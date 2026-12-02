@@ -1,0 +1,15 @@
+---
+title: "Introducción a R y RStudio"
+date: "2021-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-intror-9.PNG
+---
+
+Dicté un taller en español de introducción a R y RStudio, basado en una práctica introductoria de RECON learn. Los materiales están disponibles abajo: diapositivas y un tutorial.
+
+![](../../../figure/front-workshop-intror-9.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/cursoepidemia-intror
+- ⚒️ tutorial: https://www.reconlearn.org/post/practical-intror-spanish.html

@@ -1,0 +1,22 @@
+lang: es
+
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - text: Vitae
+        menu:
+          - href: bio.qmd
+            text: Bio
+          - href: publications.qmd
+            text: Publicaciones
+          - href: resources.qmd
+            text: Recursos
+      - href: blog/index.qmd
+        text: Blog
+      - href: about.qmd
+        text: Sobre mí
+  page-footer:
+    left: "© 2026 Andree Valle-Campos"
+    right: "Hecho con [Quarto](https://quarto.org/)"
