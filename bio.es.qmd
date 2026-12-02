@@ -1,0 +1,43 @@
+---
+title: "Bio"
+---
+
+## Experiencia
+
+**Actualmente**
+
+- Apoyo la capacitación de epidemiólogos de primera línea como técnico a tiempo parcial en [Applied Epi](https://www.appliedepi.org).
+
+**Anteriormente**
+
+- Diseñé el curso corto de [análisis de brotes y modelamiento aplicado en R](https://www.lshtm.ac.uk/study/courses/short-courses/outbreaks-analytics-R) en la London School of Hygiene & Tropical Medicine (**LSHTM**).
+- Escribí [tutoriales y guías prácticas de análisis de brotes](https://epiverse-trace.github.io/learn) para la iniciativa **Epiverse-TRACE**.
+- Elaboré una lección de [introducción a la visualización geoespacial](https://thegraphcourses.org/courses/geospatial-viz/) en R para **The GRAPH Network**.
+- Publiqué investigación de respuesta a brotes sobre [transmisión de COVID-19](https://pubmed.ncbi.nlm.nih.gov/32399507/) y [seroprevalencia](https://pubmed.ncbi.nlm.nih.gov/33817611/) con el Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (**CDC Perú**).
+
+Encuentra mis [talleres](blog/index.qmd#category=Taller), [clases](blog/index.qmd#category=Clase) y [charlas](blog/index.qmd#category=Charla) en el [blog](blog/index.qmd).
+
+## Formación
+
+- **Maestría** en Investigación Epidemiológica (UPCH, 2018), con una tesis sobre [movilidad humana e historia de la malaria](https://github.com/avallecam/movmal) en la Amazonía peruana.
+- **Licenciatura** en Genética y Biotecnología (UNMSM, 2015), con una tesis sobre [respuestas de anticuerpos en malaria vivax severa](https://github.com/avallecam/abnomic) usando microarreglos de proteínas.
+- Formado en **computación científica** aplicada a la genética y biotecnología, y en **estadística aplicada** a la epidemiología.
+
+## Habilidades
+
+- Usuario competente de **`R`**, experto en **limpieza** de datos `tidy` y entusiasta de la **visualización** con `ggplot2`.
+- Fluidez con `bash` para la **automatización**, `ssh` para la computación **remota** y `shiny` para **tableros** reactivos.
+- Experiencia construyendo **flujos de trabajo estadísticos** con datos ómicos, serológicos, de GPS, de servicios de salud y **espacio-temporales** de brotes.
+- Formación complementaria con estas comunidades: [ICTP-SAIFR](https://www.ictp-saifr.org/v-southern-summer-school-on-mathematical-biology/), [CODATA-RDA](https://www.datascienceschools.org/), [RECON](https://www.repidemicsconsortium.org/), [MetaDocencia](https://www.metadocencia.org/cursos/), [The Carpentries](https://carpentries.github.io/instructor-training/).
+
+## Contacto
+
+- Mi trabajo se ubica en la intersección entre la academia, el sector público y la comunidad de código abierto.
+- Escríbeme sobre **`R` en epidemiología**, **educación en ciencia de datos** y **modelamiento aplicado**.
+- Correo: [andree.valle-campos@outlook.com](mailto:andree.valle-campos@outlook.com)
+- LinkedIn: [avallecam](https://www.linkedin.com/in/avallecam/)
+
+::: {.vitae-nav}
+<span></span>
+[Publicaciones →](publications.qmd){.btn .btn-outline-primary}
+:::

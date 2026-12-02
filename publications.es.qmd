@@ -1,0 +1,40 @@
+---
+title: "Publicaciones"
+---
+
+## Escritos
+
+- **[Editorial]** [Ciencia de datos en salud: aplicaciones en el CDC Perú](https://avallecam.github.io/health_data_science_editorial/) (2019)
+- **[Opinión]** [Datos y transparencia para luchar contra el coronavirus](https://ojo-publico.com/1718/datos-y-transparencia-para-luchar-contra-el-coronavirus) (2020)
+
+## Charlas
+
+Las diapositivas y grabaciones de mis [charlas](blog/index.qmd#category=Charla) están reunidas en el [blog](blog/index.qmd).
+
+## Publicaciones académicas
+
+La lista completa está disponible en {{< ai orcid >}} [ORCID](https://orcid.org/0000-0002-7779-481X) y {{< ai google-scholar >}} [Google Scholar](https://scholar.google.com/citations?user=p1Tq4esAAAAJ).
+
+```{r,message=FALSE,warning=FALSE,echo=FALSE}
+library(tidyverse)
+library(scholar)
+library(knitr)
+
+id <- "p1Tq4esAAAAJ"
+
+scholar::get_publications(id) %>%
+  as_tibble() %>%
+  arrange(desc(year), desc(cites)) %>%
+  transmute(
+    Título = title,
+    Revista = journal,
+    Año = year,
+    Citas = cites
+  ) %>%
+  knitr::kable()
+```
+
+::: {.vitae-nav}
+[← Bio](bio.qmd){.btn .btn-outline-primary}
+[Recursos →](resources.qmd){.btn .btn-outline-primary}
+:::
