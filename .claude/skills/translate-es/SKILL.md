@@ -55,6 +55,7 @@ If everything is in sync, say so and stop. The script compares structure, not me
 **Translate**
 
 - `title`, headings, prose, link text, link labels, table headers and cells, button labels
+- Bold and italics: keep them, on the phrase with the same meaning
 - Categories, in the front matter and in `#category=` links:
 
 | English | Spanish |
