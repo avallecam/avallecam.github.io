@@ -1,0 +1,17 @@
+---
+title: "Buenas prácticas para un análisis reproducible, abierto y sostenible de datos de epidemias"
+date: "2025-04-23"
+categories: [Charla]
+image: ../../../figure/2025-uchile-seminar-poster.jpg
+---
+
+Di un seminario en la Escuela de Salud Pública de la Universidad de Chile, en Santiago, organizado por el Grupo de Ciencia de Datos en Salud Pública (CDSP). Respondió tres preguntas: por qué usar Git, qué es el control de versiones y cómo usarlo en epidemiología. Se enfocó en prácticas reproducibles, sostenibles y abiertas que se aprenden rápido y rinden frutos una vez dominadas, para el software usado en investigación y en la respuesta a brotes. En torno al seminario, también dicté un taller práctico de R el 22 y 24 de abril. Los materiales están disponibles abajo: las grabaciones.
+
+![](../../../figure/2025-uchile-seminar-poster.jpg){ width=60% }
+
+Enlaces a los materiales:
+
+- 📺 grabación del seminario: https://www.youtube.com/live/dCvWvT8azRg
+- 📺 grabaciones del taller: https://www.youtube.com/live/qIx9cizVeTE y https://www.youtube.com/live/y57VHe9MrF8
+- 📅 página del evento: https://saludpublica.uchile.cl/agenda/225936/seminario-buenas-practicas-para-un-analisis-reproducible
+- 💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_por-qu%C3%A9-usar-git-qu%C3%A9-es-el-control-de-activity-7319058042501709824-11vS

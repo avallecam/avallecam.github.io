@@ -1,0 +1,15 @@
+---
+title: "Análisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú"
+date: "2019-01-01"
+categories: [Charla]
+image: ../../../figure/poster-sgb-01.PNG
+---
+
+Presenté un póster sobre el análisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú. Los materiales están disponibles abajo: el póster y el repositorio de código.
+
+![](../../../figure/poster-sgb-01.PNG){ width=30% fig-align="center" }
+
+Enlaces a los materiales:
+
+- 💾 (mejor) póster: https://raw.githubusercontent.com/avallecam/cdcperu-gt_investigacion/master/20191120-poster-SGB-INSv3.jpg
+- 🍲 repo: https://avallecam.github.io/cdcperu-gt_investigacion/

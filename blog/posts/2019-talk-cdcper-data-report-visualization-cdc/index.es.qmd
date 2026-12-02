@@ -1,0 +1,14 @@
+---
+title: "cdcper: reporte y visualización de datos en CDC Perú usando R"
+date: "2019-01-01"
+categories: [Charla]
+image: ../../../figure/front-talk-cdcper-10.PNG
+---
+
+Di una charla sobre cdcper, un paquete de R para el reporte y la visualización de datos en el CDC Perú. Los materiales están disponibles abajo: diapositivas.
+
+![](../../../figure/front-talk-cdcper-10.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://speakerdeck.com/avallecam/cdcper-reporte-y-visualizacion-de-datos-en-cdc-peru-usando-r

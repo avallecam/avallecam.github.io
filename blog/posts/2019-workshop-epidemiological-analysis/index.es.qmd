@@ -1,0 +1,15 @@
+---
+title: "Análisis epidemiológico en R"
+date: "2019-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-epistat-11.PNG
+---
+
+Dicté un taller sobre análisis epidemiológico en R, como parte del curso Análisis Epidemiológico usando R. Los materiales están disponibles abajo: diapositivas y el repositorio de código.
+
+![](../../../figure/front-workshop-epistat-11.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://avallecam.github.io/epistat2019/r02.html
+- 🍲 repo: https://avallecam.github.io/epistat2019/

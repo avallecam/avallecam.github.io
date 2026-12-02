@@ -1,0 +1,16 @@
+---
+title: "[EN] Análisis de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)"
+date: "2024-11-25"
+categories: [Taller]
+image: ../../../figure/2024-gambia-presummit-training.jpg
+---
+
+Fui el instructor principal de la capacitación previa a la cumbre de Epiverse-TRACE "Outbreak Analytics and Applied Modelling with R", el primer curso de la iniciativa en África. Se realizó en la MRC Unit The Gambia at LSHTM (Fajara) del 25 al 29 de noviembre de 2024, antes de la tercera cumbre anual de Epiverse-TRACE, y fue facilitado por miembros de Epiverse-TRACE del MRCG, la LSHTM y la Pontificia Universidad Javeriana. Durante cinco días, los participantes simularon la transmisión y las intervenciones, limpiaron y visualizaron datos de casos de brotes, accedieron a distribuciones de retrasos, estimaron métricas de transmisión, pronósticos, severidad y superpropagación, y presentaron los desafíos de sus propios datos de brotes. Los materiales están disponibles abajo: el informe de la capacitación (con una foto de todos los participantes), la página del curso y una noticia.
+
+![](../../../figure/2024-gambia-presummit-training.jpg){ width=60% }
+
+Enlaces a los materiales:
+
+- 📄 informe de la capacitación: https://doi.org/10.5281/zenodo.14946723
+- 🏫 página del curso: https://epiverse-trace.github.io/gam-summit/pre-training.html
+- 📰 noticia de la LSHTM: https://www.lshtm.ac.uk/research/units/mrc-gambia/news/444596/mrcg-lshtm-hosts-3rd-annual-epiverse-summit

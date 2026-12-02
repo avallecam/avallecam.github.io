@@ -1,0 +1,16 @@
+---
+title: "[EN] serosurvey: encuestas serológicas y estimación de la prevalencia bajo clasificación errónea"
+date: "2021-01-01"
+categories: [Charla]
+image: ../../../figure/front-talk-serosurvey-5.PNG
+---
+
+Di una charla en inglés en useR! 2021 sobre serosurvey, un paquete de R para encuestas serológicas y estimación de la prevalencia bajo clasificación errónea. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.
+
+![](../../../figure/front-talk-serosurvey-5.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/serosurvey-user21
+- 🍿 video: https://youtu.be/0mugb1mE68g
+- 🍲 repo: https://github.com/avallecam/serosurvey-user21

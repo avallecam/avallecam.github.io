@@ -1,0 +1,15 @@
+---
+title: "Pruebas de hipótesis con métodos estadísticos no paramétricos"
+date: "2020-01-01"
+categories: [Charla]
+image: ../../../figure/front-talk-noparam-31.PNG
+---
+
+Di una charla sobre pruebas de hipótesis con métodos estadísticos no paramétricos. Los materiales están disponibles abajo: diapositivas y una grabación en video.
+
+![](../../../figure/front-talk-noparam-31.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/noparam2020
+- 🍿 video: https://youtu.be/1MTt1Ro-OP4

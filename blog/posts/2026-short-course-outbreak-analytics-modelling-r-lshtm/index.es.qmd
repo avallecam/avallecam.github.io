@@ -1,0 +1,18 @@
+---
+title: "[EN] Análisis de brotes y modelamiento aplicado en R: curso corto de la LSHTM"
+date: "2026-09-30"
+categories: [Taller]
+image: ../../../figure/2026-lshtm-short-course-outbreak-analytics.png
+---
+
+Diseñé y organicé las dos primeras ediciones (2025 y 2026) del curso corto en línea [Outbreak Analytics and Applied Modelling in R](https://www.lshtm.ac.uk/study/courses/short-courses/outbreaks-analytics-R) de la London School of Hygiene & Tropical Medicine (LSHTM). Estas dos cohortes reunieron a participantes de 42 países, que aprendieron en cinco grupos con sesiones por la mañana y por la tarde (hora del Reino Unido) para adaptarse a todas las zonas horarias. Los participantes usan herramientas de Epiverse-TRACE para analizar datos de brotes y construir modelos aplicados en R. Las fechas de la próxima edición se anunciarán pronto.
+
+Muchas gracias a todos mis colegas de la LSHTM y a cada estudiante que nos confió su aprendizaje. 🙏
+
+![](../../../figure/2026-lshtm-short-course-outbreak-analytics.png){ width=100% }
+
+Enlaces a los materiales:
+
+- 🎓 página del curso: https://www.lshtm.ac.uk/study/courses/short-courses/outbreaks-analytics-R
+- 📘 tutoriales: https://epiverse-trace.github.io/learn
+- 🗺️ código de la figura: https://github.com/avallecam/epicatador/blob/main/985-promo-soar-2025-2026.R

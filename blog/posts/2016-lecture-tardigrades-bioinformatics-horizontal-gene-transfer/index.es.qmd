@@ -1,0 +1,14 @@
+---
+title: "Tardígrados y bioinformática en la transferencia horizontal de genes"
+date: "2016-01-01"
+categories: [Clase]
+image: ../../../figure/front-lecture-tardigate-3.PNG
+---
+
+Dicté una clase sobre tardígrados y bioinformática en la transferencia horizontal de genes, para un curso electivo de la carrera de Genética y Biotecnología de la UNMSM. Los materiales están disponibles abajo: diapositivas.
+
+![](../../../figure/front-lecture-tardigate-3.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/tardigate2016

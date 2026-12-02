@@ -1,0 +1,15 @@
+---
+title: "Algoritmos para la detección de aberraciones en la vigilancia epidemiológica"
+date: "2020-01-01"
+categories: [Clase]
+image: ../../../figure/front-lecture-epichannel-41.png
+---
+
+Dicté una clase sobre algoritmos para detectar aberraciones en datos de vigilancia epidemiológica. Los materiales están disponibles abajo: diapositivas y el repositorio de código.
+
+![](../../../figure/front-lecture-epichannel-41.png){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://avallecam.github.io/episurv2020/0101-surveillance.html
+- 🍲 repo: https://github.com/avallecam/episurv2020/blob/main/0101-surveillance.Rmd

@@ -1,0 +1,14 @@
+---
+title: "[resumen] Cambios en los perfiles de morbilidad y mortalidad en el Perú (2002-2016). Aplicaciones con R y el paquete cdcper"
+date: "2019-01-01"
+categories: [Charla]
+image: ../../../figure/cdcperu-temporal_change-01.PNG
+---
+
+Presenté un resumen sobre los cambios en los perfiles de morbilidad y mortalidad del Perú (2002-2016), con aplicaciones de R y el paquete cdcper. Los materiales están disponibles abajo: el resumen publicado.
+
+![](../../../figure/cdcperu-temporal_change-01.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍲 resumen: https://rpmesp.ins.gob.pe/rpmesp/article/view/5178

@@ -1,0 +1,15 @@
+---
+title: "Introducción al uso de proyectos en R"
+date: "2021-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-projects-3.PNG
+---
+
+Dicté un taller sobre la gestión de proyectos con R projects, como parte del curso introductorio de R del CDC Perú. Los materiales están disponibles abajo: diapositivas y el repositorio de código.
+
+![](../../../figure/front-workshop-projects-3.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/r02proyectos
+- 🍲 repo: https://cdcperucursos.github.io/cursorcdc1.html

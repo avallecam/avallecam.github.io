@@ -1,0 +1,16 @@
+---
+title: "Ciencia reproducible y análisis de microarreglos"
+date: "2017-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-reprosci-6.PNG
+---
+
+Dicté un taller sobre ciencia reproducible y análisis de microarreglos, como parte de un curso teórico-práctico de Bioinformática. Los materiales están disponibles abajo: diapositivas, un tutorial y el repositorio de código.
+
+![](../../../figure/front-workshop-reprosci-6.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/reproscience-intro
+- ⚒️ tutorial: https://avallecam.github.io/bioinfo2017/biocmicro.nb.html
+- 🍲 repo: https://avallecam.github.io/bioinfo2017/

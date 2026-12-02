@@ -1,0 +1,15 @@
+---
+title: "[EN] Análisis de brotes y modelamiento aplicado con R (MRC/UVRI & LSHTM Uganda)"
+date: "2025-08-11"
+categories: [Taller]
+image: ../../../figure/2025-mrc-uganda-poster.jpg
+---
+
+Fui el instructor principal de un taller práctico de fortalecimiento de capacidades de dos semanas sobre análisis de brotes y modelamiento aplicado con R, organizado por la MRC/UVRI & LSHTM Uganda Research Unit en Entebbe, Uganda, del 11 al 22 de agosto de 2025. Los participantes usaron herramientas de Epiverse-TRACE para investigar y responder a brotes de enfermedades. Los materiales están disponibles abajo: los tutoriales.
+
+![](../../../figure/2025-mrc-uganda-group-photo.jpg){ width=100% }
+
+Enlaces a los materiales:
+
+- 📘 tutoriales: https://epiverse-trace.github.io/learn
+- 💬 convocatoria de MRC Uganda: https://x.com/MRC_Uganda/status/1932699086987071498

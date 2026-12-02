@@ -1,0 +1,16 @@
+---
+title: "Redes reguladoras de genes utilizando teoría de grafos y autómatas finitos"
+date: "2017-01-01"
+categories: [Clase]
+image: ../../../figure/front-lecture-grn-3.PNG
+---
+
+Dicté clases sobre redes reguladoras de genes utilizando teoría de grafos y autómatas finitos, para el curso de Biomatemática de la UNMSM (2015-2017). Los materiales están disponibles abajo: diapositivas, un tutorial y el repositorio de código.
+
+![](../../../figure/front-lecture-grn-3.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/biomath2017_
+- ⚒️ tutorial: https://github.com/avallecam/gene_regulatory_networks/blob/main/GRN_py/UNAM_mat2.ipynb
+- 🍲 repo: https://github.com/avallecam/gene_regulatory_networks

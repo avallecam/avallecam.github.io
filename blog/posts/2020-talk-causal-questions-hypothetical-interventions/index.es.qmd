@@ -1,0 +1,14 @@
+---
+title: "Preguntas causales para intervenciones hipotéticas"
+date: "2020-01-01"
+categories: [Charla]
+image: ../../../figure/front-talk-causal-51.png
+---
+
+Di una charla sobre preguntas causales para intervenciones hipotéticas. Los materiales están disponibles abajo: diapositivas.
+
+![](../../../figure/front-talk-causal-51.png){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/casual_question

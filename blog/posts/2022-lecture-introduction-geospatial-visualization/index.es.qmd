@@ -1,0 +1,15 @@
+---
+title: "[EN] Introducción a la visualización geoespacial"
+date: "2022-01-01"
+categories: [Clase]
+image: ../../../figure/2022-graph-courses-geospatial-viz.jpg
+---
+
+Elaboré y presenté en inglés una lección sobre visualización geoespacial en R para The GRAPH Courses. Cubre la manipulación de datos y la elaboración de mapas con {ggplot2} y {sf}: mapas temáticos y de densidad, shapefiles, límites de países y administrativos con {geoboundaries}, elementos físicos (carreteras, ríos, edificios), etiquetas, escalas y flechas de norte, y flujos de trabajo SIG reproducibles. Los materiales están disponibles abajo: la página del curso y una lista de videos.
+
+![](../../../figure/2022-graph-courses-geospatial-viz.jpg){ width=100% }
+
+Enlaces a los materiales:
+
+- 📚 curso: https://thegraphcourses.org/courses/geospatial-viz/
+- 📺 lista de videos (7 videos): https://www.youtube.com/playlist?list=PLkkleDPMR2sUBWvaj6tqd69tWbX7XBghh

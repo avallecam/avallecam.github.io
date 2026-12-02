@@ -1,0 +1,16 @@
+---
+title: "R aplicado a la epidemiología"
+date: "2019-01-01"
+categories: [Charla]
+image: ../../../figure/front-talk-epiapli-5.PNG
+---
+
+Di una charla sobre R aplicado a la epidemiología durante la Semana de la Epidemiología, en septiembre de 2019. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.
+
+![](../../../figure/front-talk-epiapli-5.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://speakerdeck.com/avallecam/r-aplicado-a-epidemiologia
+- 🍿 video: https://youtu.be/C3Yqw883jrs
+- 🍲 repo: https://avallecam.github.io/epiapli2019/

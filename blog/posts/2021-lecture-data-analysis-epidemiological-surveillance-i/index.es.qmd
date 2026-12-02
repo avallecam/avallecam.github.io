@@ -1,0 +1,15 @@
+---
+title: "Análisis de datos en vigilancia epidemiológica I: persona, lugar, tiempo y curva epidémica"
+date: "2021-01-01"
+categories: [Clase]
+image: ../../../figure/front-lecture-personplacetime.PNG
+---
+
+Dicté una clase sobre análisis de datos en vigilancia epidemiológica: persona, lugar, tiempo y curva epidémica. Los materiales están disponibles abajo: un tutorial y un tutorial adicional.
+
+![](../../../figure/front-lecture-personplacetime.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- ⚒️ tutorial: https://rpubs.com/avallecam/episurv2021parte1
+- ⚒️ extra: canal endémico https://rpubs.com/avallecam/episurv2021

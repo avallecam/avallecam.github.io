@@ -1,0 +1,14 @@
+---
+title: "Introducción al análisis espacial"
+date: "2021-01-01"
+categories: [Charla]
+image: ../../../figure/spatial-peru-01.PNG
+---
+
+Di una charla de introducción al análisis espacial. Los materiales están disponibles abajo: diapositivas.
+
+![](../../../figure/spatial-peru-01.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/espacial2021

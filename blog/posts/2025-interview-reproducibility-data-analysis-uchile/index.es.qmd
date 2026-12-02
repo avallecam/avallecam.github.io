@@ -1,0 +1,17 @@
+---
+title: "Entrevista: prácticas para proyectos de análisis de datos más reproducibles"
+date: "2025-04-30"
+categories: [Entrevista]
+image: ../../../figure/2025-uchile-seminar-photo.jpg
+---
+
+Después del seminario y el taller en la Escuela de Salud Pública de la Universidad de Chile, respondí cuatro preguntas sobre cómo hacer más reproducibles los proyectos de análisis de datos. Recomendé tres prácticas: el paquete {rcompendium} para estructurar un proyecto, {renv} para registrar las versiones de los paquetes y un README que explique qué hace el análisis y cómo reutilizarlo. También conversamos sobre cómo compartir el código de análisis cuando los datos son restringidos, y sobre qué limita la interoperabilidad de datos entre los sistemas públicos y privados.
+
+Gracias al Grupo de Ciencia de Datos en Salud Pública y a la Escuela de Salud Pública por la invitación. También conocí el enfoque transdisciplinario de la escuela y de la Facultad de Medicina.
+
+![](../../../figure/2025-uchile-seminar-photo.jpg){ width=100% }
+
+Enlaces a los materiales:
+
+- 📰 entrevista: https://saludpublica.uchile.cl/noticias/227671
+- 💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_cuatro-reproducibilidad-transdisciplinar-activity-7323522611882127361-CmhM
