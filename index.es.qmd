@@ -1,0 +1,23 @@
+---
+title: "Andree Valle-Campos"
+image: figure/avallecam-perfil-2024.jpg
+about:
+  template: trestles
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/avallecam/
+    - icon: github
+      text: GitHub
+      href: https://github.com/avallecam
+    - icon: file-earmark-pdf
+      text: CV
+      href: https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos.pdf
+---
+
+¡Hola! Soy Andree, un epidemiólogo peruano que trabaja en análisis de brotes, serología y ciencia de datos en salud. Conecto la epidemiología con los métodos cuantitativos para hacer la respuesta a brotes más accesible a través de la enseñanza y la ciencia abierta.
+
+Más recientemente, en la **London School of Hygiene & Tropical Medicine (LSHTM)**, desarrollé y organicé el curso corto de análisis de brotes y modelamiento aplicado en R, a partir de los tutoriales y guías prácticas que escribí para el proyecto Epiverse-TRACE. He capacitado a **más de 300 epidemiólogos en cinco continentes**.
+
+También **desarrollo y contribuyo a paquetes de R** que ayudan a los epidemiólogos de campo a analizar listas de casos, encuestas de contactos sociales y datos serológicos para producir estimaciones y escenarios en tiempo real. Estoy abierto a consultorías y puestos en epidemiología de enfermedades infecciosas y capacitación, en el Perú o de forma remota. [Conversemos](mailto:andree.valle-campos@outlook.com).

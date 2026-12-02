@@ -1,0 +1,17 @@
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Vitae
+        menu:
+          - href: bio.qmd
+            text: Bio
+          - href: publications.qmd
+            text: Publications
+          - href: resources.qmd
+            text: Resources
+      - href: blog/index.qmd
+        text: Blog
+      - href: about.qmd
+        text: About

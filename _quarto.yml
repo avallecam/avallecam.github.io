@@ -2,6 +2,12 @@ project:
   type: website
   output-dir: _site
 
+# Each language profile (_quarto-en.yml, _quarto-es.yml) defines its own
+# navbar$left; Quarto concatenates arrays across profiles, so the left menu
+# must not live here. English is the default for plain `quarto render`.
+profile:
+  default: en
+
 website:
   title: "Andree Valle Campos"
   site-url: https://avallecam.github.io
@@ -9,18 +15,6 @@ website:
   open-graph: true
   twitter-card: true
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - text: Vitae
-        menu:
-          - bio.qmd
-          - publications.qmd
-          - resources.qmd
-      - href: blog/index.qmd
-        text: Blog
-      - href: about.qmd
-        text: About
     right:
       - icon: github
         href: https://github.com/avallecam
@@ -47,3 +41,17 @@ format:
 
 execute:
   freeze: auto
+
+lang: en
+
+babelquarto:
+  languagelinks: navbar
+  mainlanguage: "en"
+  languages: ["es"]
+  languagecodes:
+    - name: en
+      text: "English"
+    - name: es
+      text: "Español"
+title-es: "Andree Valle Campos"
+description-es: "Andree Valle-Campos: epidemiólogo y desarrollador de R que hace accesible el análisis de brotes mediante la enseñanza y la ciencia abierta."
