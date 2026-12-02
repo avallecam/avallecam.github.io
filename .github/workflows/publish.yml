@@ -26,13 +26,21 @@ jobs:
 
       - name: Restore R dependencies (renv)
         uses: r-lib/actions/setup-renv@v2
+        env:
+          # babelquarto is pinned to a GitHub commit in renv.lock
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Render and publish
-        uses: quarto-dev/quarto-actions/publish@v2
+      # babelquarto renders English to _site/ and Spanish to _site/es/.
+      # quarto-actions/publish would only render the English site.
+      - name: Render site (English and Spanish)
+        run: Rscript _render.R
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          target: gh-pages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./_site
