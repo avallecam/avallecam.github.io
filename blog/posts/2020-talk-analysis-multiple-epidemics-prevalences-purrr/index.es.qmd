@@ -1,0 +1,15 @@
+---
+title: "Análisis de #epidemias múltiples y prevalencias con R y purrr"
+date: "2020-01-01"
+categories: [Charla]
+image: ../../../figure/front-talk-purrr-8.PNG
+---
+
+Di una charla en el Laboratorio de Innovación en Salud (BBS) sobre el análisis de múltiples epidemias y prevalencias con R y purrr. Los materiales están disponibles abajo: diapositivas y una grabación en video.
+
+![](../../../figure/front-talk-purrr-8.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/bbslisepi
+- 🍿 video: https://youtu.be/mxX8tDmC45E

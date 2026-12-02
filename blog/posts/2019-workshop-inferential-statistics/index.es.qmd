@@ -1,0 +1,15 @@
+---
+title: "Estadística inferencial en R"
+date: "2019-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-biostats-31.PNG
+---
+
+Dicté un taller sobre estadística inferencial en R, como primer día de un curso de análisis de RNA-seq en el CDC Perú. Los materiales están disponibles abajo: diapositivas y el repositorio de código.
+
+![](../../../figure/front-workshop-biostats-31.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://avallecam.github.io/biostat2019/00-biostat2019-slides.html
+- 🍲 repo: https://avallecam.github.io/biostat2019/

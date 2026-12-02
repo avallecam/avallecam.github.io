@@ -1,0 +1,19 @@
+---
+title: "Epiverse-TRACE: un ecosistema de software colaborativo para analizar datos y simular escenarios en la respuesta a brotes"
+date: "2025-05-23"
+categories: [Charla]
+image: ../../../figure/2025-cdcperu-epiverse-trace.jpg
+---
+
+Di un webinar por invitación del CDC Perú y el Ministerio de Salud del Perú. La charla tuvo dos partes:
+
+- Una introducción a la brecha de software que cubre [Epiverse-TRACE](https://epiverse-trace.github.io/), cómo aprenderlo y por qué usamos GitHub.
+- Una demostración de programación en vivo sobre limpieza y validación de datos, curvas epidémicas, riesgo de letalidad ajustado por tiempo y variabilidad individual de la transmisión (superpropagación) para el rastreo de contactos. Mostró cómo los paquetes de R nuevos y existentes funcionan junto con el tidyverse: {cleanepi}, {linelist}, {incidence2}, {cfr}, {epiparameter}, {epicontacts}, {fitdistrplus} y {superspreading}.
+
+![](../../../figure/2025-cdcperu-epiverse-trace.jpg){ width=60% }
+
+Enlaces a los materiales:
+
+- 📺 grabación (Facebook): https://www.facebook.com/cdcperuminsa/videos/webinar-epiverse-trace-un-ecosistema-de-software-colaborativo-para-analizar-dato/1249834916760814/
+- 👥 Epiverse-TRACE: https://epiverse-trace.github.io/people.html
+- 💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_cdcper%C3%BA-livecoding-interoperabilidad-activity-7332170588435664896-6leK

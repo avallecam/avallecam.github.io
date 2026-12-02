@@ -1,0 +1,15 @@
+---
+title: "Introducción al análisis estadístico de epidemias"
+date: "2021-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-outbreak-3.PNG
+---
+
+Dicté un taller de introducción al análisis estadístico de epidemias, basado en las prácticas de respuesta a brotes en tiempo real de RECON learn. Los materiales están disponibles abajo: diapositivas y un tutorial.
+
+![](../../../figure/front-workshop-outbreak-3.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/cursoepidemias-analisisbrote
+- ⚒️ tutorial: https://www.reconlearn.org/post/real-time-response-1-spanish.html

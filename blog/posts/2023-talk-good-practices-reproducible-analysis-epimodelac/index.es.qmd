@@ -1,0 +1,16 @@
+---
+title: "Buenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes"
+date: "2023-12-05"
+categories: [Charla]
+image: ../../../figure/2023-epimodelac-bogota.jpg
+---
+
+Di una charla en el Curso Internacional de Análisis de Brotes y Modelamiento en Salud Pública (EpiModelac 2023) en Bogotá, Colombia, dirigido por la Pontificia Universidad Javeriana como parte de Epiverse-TRACE LAC. En el segundo día del curso, dedicado a estadística y métodos para la respuesta a brotes, presenté buenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes y epidemias. Los materiales están disponibles abajo: un tutorial y la página del curso.
+
+![](../../../figure/2023-epimodelac-bogota.jpg){ width=100% }
+
+Enlaces a los materiales:
+
+- 📘 tutorial: https://epiverse-trace.github.io/research-compendium/
+- 🏫 curso: https://epiverse-trace.github.io/epimodelac/
+- 💬 publicación de Epiverse-TRACE: https://x.com/Epiverse_TRACE/status/1732870364248654020

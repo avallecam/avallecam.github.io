@@ -1,0 +1,15 @@
+---
+title: "[EN] Epiverse-TRACE: análisis de brotes y modelamiento aplicado de enfermedades infecciosas"
+date: "2025-12-04"
+categories: [Charla]
+image: ../../../figure/2025-bma-epiverse-trace.jpg
+---
+
+Junto con Abdoelnaser Degoot, y con la moderación de Emmanuel J. Dansu, di en inglés el cuarto webinar trimestral de 2025 de la Black in Mathematics Association (BMA). Presentamos [Epiverse-TRACE](https://epiverse-trace.github.io/) y la brecha que cubre en el ecosistema de R para la respuesta a brotes. Luego programamos en vivo un modelo SEIR-V para mostrar cómo funcionan juntos los paquetes: {epidemics}, {EpiEstim}, {epiparameter} y {socialmixr}. Los materiales están disponibles abajo: la grabación, con recursos en la descripción del video.
+
+![](../../../figure/2025-bma-epiverse-trace.jpg){ width=60% }
+
+Enlaces a los materiales:
+
+- 📺 grabación: https://www.youtube.com/watch?v=FSsXIBG_nwI
+- 💬 publicación de Epiverse-TRACE en LinkedIn: https://www.linkedin.com/posts/epiverse-trace_bma-q4webinar-25-epiverse-trace-for-outbreak-activity-7404155372695064576-NzXA

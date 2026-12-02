@@ -1,0 +1,15 @@
+---
+title: "Modelos lineales en R"
+date: "2019-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-biostat-6.PNG
+---
+
+Dicté un taller sobre modelos lineales en R, como parte del curso Análisis Epidemiológico usando R. Los materiales están disponibles abajo: diapositivas y el repositorio de código.
+
+![](../../../figure/front-workshop-biostat-6.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://avallecam.github.io/epistat2019/r01.html
+- 🍲 repo: https://avallecam.github.io/epistat2019/

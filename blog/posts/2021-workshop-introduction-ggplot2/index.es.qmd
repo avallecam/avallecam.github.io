@@ -1,0 +1,16 @@
+---
+title: "Introducción a ggplot2"
+date: "2021-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-ggplot-11.PNG
+---
+
+Dicté un taller de introducción a la visualización de datos con ggplot2. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.
+
+![](../../../figure/front-workshop-ggplot-11.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/r08ggplot2
+- 🍿 video: https://youtu.be/waE31-OG8Ho
+- 🍲 repo: https://github.com/avallecam/workshop_ggplot2

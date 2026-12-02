@@ -1,0 +1,14 @@
+---
+title: "Visualización de datos de salud pública y epidemiología de campo"
+date: "2021-01-01"
+categories: [Clase]
+image: ../../../figure/front-lecture-dashboards-2.PNG
+---
+
+Dicté una clase sobre visualización de datos de salud pública y epidemiología de campo. Los materiales están disponibles abajo: diapositivas.
+
+![](../../../figure/front-lecture-dashboards-2.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: https://bit.ly/epiviz2021

@@ -1,0 +1,15 @@
+---
+title: "Análisis de datos en vigilancia epidemiológica II: análisis espacial"
+date: "2021-01-01"
+categories: [Clase]
+image: ../../../figure/front-lecture-spatial-8.PNG
+---
+
+Dicté una clase sobre análisis de datos en vigilancia epidemiológica, enfocada en el análisis espacial. Los materiales están disponibles abajo: diapositivas y un tutorial.
+
+![](../../../figure/front-lecture-spatial-8.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍭 diapositivas: http://bit.ly/episurv2021parte2
+- ⚒️ tutorial: https://rpubs.com/avallecam/episurv2021parte2

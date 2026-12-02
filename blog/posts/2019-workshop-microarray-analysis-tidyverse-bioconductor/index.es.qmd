@@ -1,0 +1,14 @@
+---
+title: "Análisis de microarreglos con Tidyverse y Bioconductor"
+date: "2019-01-01"
+categories: [Taller]
+image: ../../../figure/front-workshop-microarray-2.PNG
+---
+
+Dicté un taller sobre análisis de microarreglos con Tidyverse y Bioconductor. Los materiales están disponibles abajo: el repositorio de código.
+
+![](../../../figure/front-workshop-microarray-2.PNG){ width=100% }
+
+Enlaces a los materiales:
+
+- 🍲 repo: https://github.com/avallecam/bioinfo2019
