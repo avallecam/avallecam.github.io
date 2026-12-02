@@ -4,8 +4,8 @@ Personal website of Andree Valle-Campos, built with [Quarto](https://quarto.org)
 
 ## How it works (short version)
 
-1. Edit `.qmd` files locally. Each page has an English file (`bio.qmd`) and a Spanish file next to it (`bio.es.qmd`).
-2. Commit and push to `master`.
+1. Write or edit the English `.qmd` files. Each page has a Spanish file next to it (`bio.qmd`, `bio.es.qmd`).
+2. In Claude Code, run `/translate-es` to create or update the Spanish files, review them, then commit both languages and push to `master`.
 3. A GitHub Action (`.github/workflows/publish.yml`) renders both languages with babelquarto and pushes the HTML to the `gh-pages` branch.
 4. GitHub Pages serves the `gh-pages` branch. The live site updates a few minutes later.
 
@@ -17,6 +17,7 @@ You never commit the rendered HTML yourself. `_site/` is gitignored.
 |---|---|
 | `_quarto.yml` | Site config shared by both languages: theme, footer, freeze, babelquarto settings |
 | `_quarto-en.yml`, `_quarto-es.yml` | Per-language profiles: the left navbar menu (and Spanish footer) |
+| `.claude/skills/translate-es/` | The `/translate-es` skill: translation rules, glossary and sync check |
 | `_render.R` | Builds both languages into `_site/` (used locally and in CI) |
 | `index.qmd` | Home page |
 | `bio.qmd`, `publications.qmd`, `resources.qmd`, `about.qmd` | Top-level pages (Vitae menu + About) |
@@ -48,6 +49,25 @@ Rscript -e 'servr::httw("_site", port = 4321)'   # preview the full build, langu
 
 Run `_render.R` from a terminal, not from an interactive R console: babelquarto copies the whole project to a temporary folder for each language, and the build takes a few minutes. Without the URL argument, the language links point at the live site.
 
+### Translating with `/translate-es`
+
+Write in English only, then open the project in Claude Code and run:
+
+```
+/translate-es                          # everything new or changed
+/translate-es blog/posts/<post-folder> # one post
+```
+
+It creates missing Spanish files, updates only the passages whose English changed, and leaves everything uncommitted for you to review. The wording rules and glossary are in `.claude/skills/translate-es/SKILL.md`; edit them there when you prefer another term.
+
+To only check whether the two languages are in sync, without Claude:
+
+```bash
+Rscript --vanilla .claude/skills/translate-es/scripts/check.R
+```
+
+Sync English changes before correcting a Spanish file by hand: a commit that touches the Spanish file marks that page as up to date.
+
 ### Two languages: the rules
 
 - **Every page needs both files.** babelquarto builds the Spanish site only from `*.es.qmd` files. A page without a Spanish file doesn't exist under `/es/` (there is no fallback to English), and links to it from Spanish pages break.
@@ -56,9 +76,7 @@ Run `_render.R` from a terminal, not from an interactive R console: babelquarto 
 
 ### Adding a blog post (workshop, lecture or talk)
 
-Create a folder `blog/posts/<year>-<type>-<short-slug>/` with two files.
-
-`index.qmd`:
+Create `blog/posts/<year>-<type>-<short-slug>/index.qmd`:
 
 ```yaml
 ---
@@ -69,16 +87,7 @@ image: ../../../figure/<image-file>.png
 ---
 ```
 
-`index.es.qmd`, same `date` and `image`, Spanish title, text and category:
-
-```yaml
----
-title: "Título del post"
-date: "2024-05-01"
-categories: [Taller]      # Taller | Clase | Charla | Entrevista
-image: ../../../figure/<image-file>.png
----
-```
+Then run `/translate-es` to create `index.es.qmd` beside it, with the same `date` and `image` and the Spanish title, text and category.
 
 Title prefixes: in English, `[ES]` marks an event held in Spanish; in Spanish, `[EN]` marks an event held in English.
 
@@ -86,7 +95,7 @@ Title prefixes: in English, `[ES]` marks an event held in Spanish; in Spanish, `
 
 The site uses `execute: freeze: auto`. R code is re-run only when its source file changes, and the results are stored in `_freeze/`. CI uses the frozen results, so:
 
-> After editing a page with R code, render it locally (`quarto render publications.qmd` or `quarto render publications.es.qmd`) and **commit the updated `_freeze/` folder** along with the `.qmd`.
+> After editing a page with R code, render it locally (`quarto render publications.qmd` or `quarto render publications.es.qmd --profile es`) and **commit the updated `_freeze/` folder** along with the `.qmd`.
 
 babelquarto reads the Spanish results from `_freeze/publications.es/`.
 
