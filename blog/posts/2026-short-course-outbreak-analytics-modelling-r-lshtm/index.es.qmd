@@ -1,5 +1,5 @@
 ---
-title: "[EN] Análisis de brotes y modelamiento aplicado en R: curso corto de la LSHTM"
+title: "[EN] Analítica de brotes y modelamiento aplicado en R: curso corto de la LSHTM"
 date: "2026-09-30"
 categories: [Taller]
 image: ../../../figure/2026-lshtm-short-course-outbreak-analytics.png

@@ -1,5 +1,5 @@
 ---
-title: "[EN] Análisis de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)"
+title: "[EN] Analítica de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)"
 date: "2024-11-25"
 categories: [Taller]
 image: ../../../figure/2024-gambia-presummit-training.jpg
