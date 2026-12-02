@@ -1,0 +1,78 @@
+/* Typography: rely on the cosmo theme defaults, only loosen line height */
+body {
+  line-height: 1.7;
+}
+
+/* Home page (trestles): comfortable reading width for the bio */
+.quarto-about-trestles .about-contents {
+  max-width: 42rem;
+}
+
+/* Home page (trestles): smaller photo on phones */
+@media (max-width: 767.98px) {
+  .quarto-about-trestles .about-image.round {
+    width: 10em !important;
+    height: 10em !important;
+  }
+}
+
+/* Blog listing: let long URLs wrap so the date column stays visible */
+.quarto-post .body {
+  min-width: 0;
+}
+.quarto-post .listing-description {
+  overflow-wrap: anywhere;
+}
+
+/* Vitae pages: previous / next buttons at the end of each page */
+.vitae-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--bs-border-color);
+}
+.vitae-nav p {
+  margin: 0;
+  display: contents;
+}
+
+/* Language switcher (inserted by babelquarto before Home): move it to the right
+   end of the menu and make it look like the other navbar links */
+#navbarCollapse .navbar-nav:has(#languages-links-parent) {
+  flex-grow: 1;
+}
+#navbarCollapse .nav-item:has(> #languages-links-parent) {
+  order: 1;
+}
+#languages-button {
+  --bs-btn-color: var(--bs-nav-link-color);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: transparent;
+  --bs-btn-hover-color: var(--bs-nav-link-hover-color);
+  --bs-btn-hover-bg: transparent;
+  --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-color: var(--bs-navbar-active-color);
+  --bs-btn-active-bg: transparent;
+  --bs-btn-active-border-color: transparent;
+  --bs-btn-active-shadow: none;
+  padding: var(--bs-nav-link-padding-y) 0.6rem;
+  border: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+#languages-button::after {
+  opacity: 0.75;
+  vertical-align: 0.175em;
+}
+@media (min-width: 992px) {
+  #navbarCollapse .nav-item:has(> #languages-links-parent) {
+    margin-left: auto;
+  }
+  #languages-links {
+    right: 0;
+    left: auto;
+  }
+}

@@ -37,3 +37,42 @@ body {
   margin: 0;
   display: contents;
 }
+
+/* Language switcher (inserted by babelquarto before Home): move it to the right
+   end of the menu and make it look like the other navbar links */
+#navbarCollapse .navbar-nav:has(#languages-links-parent) {
+  flex-grow: 1;
+}
+#navbarCollapse .nav-item:has(> #languages-links-parent) {
+  order: 1;
+}
+#languages-button {
+  --bs-btn-color: var(--bs-nav-link-color);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: transparent;
+  --bs-btn-hover-color: var(--bs-nav-link-hover-color);
+  --bs-btn-hover-bg: transparent;
+  --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-color: var(--bs-navbar-active-color);
+  --bs-btn-active-bg: transparent;
+  --bs-btn-active-border-color: transparent;
+  --bs-btn-active-shadow: none;
+  padding: var(--bs-nav-link-padding-y) 0.6rem;
+  border: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+#languages-button::after {
+  opacity: 0.75;
+  vertical-align: 0.175em;
+}
+@media (min-width: 992px) {
+  #navbarCollapse .nav-item:has(> #languages-links-parent) {
+    margin-left: auto;
+  }
+  #languages-links {
+    right: 0;
+    left: auto;
+  }
+}
