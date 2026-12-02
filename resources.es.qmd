@@ -1,0 +1,56 @@
+---
+title: "Recursos"
+---
+
+## Paquetes de R
+
+### Desarrollados
+
+| Paquete | Descripción | Estado |
+|---------|-------------|--------|
+| [serosurvey](https://avallecam.github.io/serosurvey/) | Estimar prevalencias a partir de encuestas serológicas | Estable |
+| [covid19viz](https://avallecam.github.io/covid19viz/) | Acceder a datos de COVID-19 | Estable |
+| [powder](https://github.com/avallecam/powder) | Análisis de potencia (tidy) | Estable |
+| [cdcper](https://github.com/avallecam/cdcper) | Funciones para el CDC Perú | Estable |
+| [epichannel](https://github.com/avallecam/epichannel) | Crear canales endémicos | Estable |
+| [epitidy](https://github.com/avallecam/epitidy) | Tablas y salidas de modelos | Estable |
+| [incidenceflow](https://github.com/avallecam/incidenceflow) | Flujos de trabajo de epidemias | En desarrollo |
+| [sitreper](https://github.com/avallecam/sitreper) | Informes de situación en el Perú | En desarrollo |
+| [epihelper](https://avallecam.github.io/epihelper/) | Funciones auxiliares personalizadas | En desarrollo |
+
+### Contribuciones
+
+Contribuyo a paquetes y materiales de aprendizaje que ayudan a los epidemiólogos de campo a analizar datos de brotes en R:
+
+- **[Epiverse-TRACE](https://epiverse-trace.github.io/)**: un ecosistema de paquetes de R para el análisis de brotes. Co-lideré el desarrollo de sus [materiales de aprendizaje](https://epiverse-trace.github.io/learn.html):
+  - Leer, limpiar, validar y agregar datos ([tutorials-early](https://epiverse-trace.github.io/tutorials-early/))
+  - Análisis en tiempo real, pronósticos y superpropagación ([tutorials-middle](https://epiverse-trace.github.io/tutorials-middle/))
+  - Modelamiento de escenarios, matrices de contacto y carga de enfermedad ([tutorials-late](https://epiverse-trace.github.io/tutorials-late/))
+  - [Guías prácticas](https://epiverse-trace.github.io/howto/) de análisis de brotes con R
+- **[ENDES.PE](https://github.com/horaciochacon/ENDES.PE)**: acceder y analizar datos de la Encuesta Demográfica y de Salud Familiar (ENDES) del Perú.
+
+Los materiales de enseñanza de mis [talleres](blog/index.qmd#category=Taller) y [clases](blog/index.qmd#category=Clase) están en el [blog](blog/index.qmd).
+
+## Tableros
+
+- Vigilancia de enfermedades: <https://avallecam.github.io/shiny-server/per/index.html>
+- Exploración de datos: <https://avallecam.shinyapps.io/data_qc-es/> ([versión en inglés](https://avallecam.shinyapps.io/data_qc/))
+
+## Plantillas
+
+- Tablas: <https://bit.ly/epitables>
+- Manuscritos: <https://bit.ly/draftmanuscript>
+- Formularios de encuesta: <https://ee.kobotoolbox.org/x/oW0aWyxX>
+- Regresión lineal: <https://bit.ly/gglinearregression>
+- Página web: <https://github.com/avallecam/avallecam.github.io>
+
+## Otras contribuciones
+
+- Una **cheatsheet** de código llena de ejemplos reproducibles en [GitHub Gist](https://gist.github.com/avallecam).
+- **Respuestas** para la comunidad de [Stack Overflow](https://stackoverflow.com/users/6702544/avallecam).
+- **Enlaces** útiles sobre muchos temas en un [tablero de Trello](https://trello.com/b/xtO9VP36/scibites) público.
+
+::: {.vitae-nav}
+[← Publicaciones](publications.qmd){.btn .btn-outline-primary}
+<span></span>
+:::
