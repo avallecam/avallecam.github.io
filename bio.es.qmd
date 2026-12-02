@@ -10,8 +10,8 @@ title: "Bio"
 
 **Anteriormente**
 
-- Diseñé el curso corto de [análisis de brotes y modelamiento aplicado en R](https://www.lshtm.ac.uk/study/courses/short-courses/outbreaks-analytics-R) en la London School of Hygiene & Tropical Medicine (**LSHTM**).
-- Escribí [tutoriales y guías prácticas de análisis de brotes](https://epiverse-trace.github.io/learn) para la iniciativa **Epiverse-TRACE**.
+- Diseñé el curso corto de [analítica de brotes y modelamiento aplicado en R](https://www.lshtm.ac.uk/study/courses/short-courses/outbreaks-analytics-R) en la London School of Hygiene & Tropical Medicine (**LSHTM**).
+- Escribí [tutoriales y guías prácticas de analítica de brotes](https://epiverse-trace.github.io/learn) para la iniciativa **Epiverse-TRACE**.
 - Elaboré una lección de [introducción a la visualización geoespacial](https://thegraphcourses.org/courses/geospatial-viz/) en R para **The GRAPH Network**.
 - Publiqué investigación de respuesta a brotes sobre [transmisión de COVID-19](https://pubmed.ncbi.nlm.nih.gov/32399507/) y [seroprevalencia](https://pubmed.ncbi.nlm.nih.gov/33817611/) con el Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (**CDC Perú**).
 

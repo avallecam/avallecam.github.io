@@ -22,11 +22,11 @@ title: "Recursos"
 
 Contribuyo a paquetes y materiales de aprendizaje que ayudan a los epidemiólogos de campo a analizar datos de brotes en R:
 
-- **[Epiverse-TRACE](https://epiverse-trace.github.io/)**: un ecosistema de paquetes de R para el análisis de brotes. Co-lideré el desarrollo de sus [materiales de aprendizaje](https://epiverse-trace.github.io/learn.html):
+- **[Epiverse-TRACE](https://epiverse-trace.github.io/)**: un ecosistema de paquetes de R para la analítica de brotes. Co-lideré el desarrollo de sus [materiales de aprendizaje](https://epiverse-trace.github.io/learn.html):
   - Leer, limpiar, validar y agregar datos ([tutorials-early](https://epiverse-trace.github.io/tutorials-early/))
   - Análisis en tiempo real, pronósticos y superpropagación ([tutorials-middle](https://epiverse-trace.github.io/tutorials-middle/))
   - Modelamiento de escenarios, matrices de contacto y carga de enfermedad ([tutorials-late](https://epiverse-trace.github.io/tutorials-late/))
-  - [Guías prácticas](https://epiverse-trace.github.io/howto/) de análisis de brotes con R
+  - [Guías prácticas](https://epiverse-trace.github.io/howto/) de analítica de brotes con R
 - **[ENDES.PE](https://github.com/horaciochacon/ENDES.PE)**: acceder y analizar datos de la Encuesta Demográfica y de Salud Familiar (ENDES) del Perú.
 
 Los materiales de enseñanza de mis [talleres](blog/index.qmd#category=Taller) y [clases](blog/index.qmd#category=Clase) están en el [blog](blog/index.qmd).

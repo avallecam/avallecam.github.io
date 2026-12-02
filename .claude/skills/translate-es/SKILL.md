@@ -86,7 +86,8 @@ For a new category, ask the user for the Spanish name, then add it here and to `
 | slides, video, recording | diapositivas, video, grabación |
 | repo, tutorial, course page | repo, tutorial, página del curso |
 | LinkedIn post | publicación en LinkedIn |
-| outbreak analytics | análisis de brotes |
+| outbreak analytics (the field) | analítica de brotes |
+| analyse outbreak data | analizar datos de brotes |
 | applied modelling | modelamiento aplicado |
 | outbreak response | respuesta a brotes |
 | superspreading | superpropagación |

@@ -1,5 +1,5 @@
 ---
-title: "[EN] Epiverse-TRACE: análisis de brotes y modelamiento aplicado de enfermedades infecciosas"
+title: "[EN] Epiverse-TRACE: analítica de brotes y modelamiento aplicado de enfermedades infecciosas"
 date: "2025-12-04"
 categories: [Charla]
 image: ../../../figure/2025-bma-epiverse-trace.jpg
