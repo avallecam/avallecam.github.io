@@ -1,3 +1,10 @@
+# Keep the Spanish files out of `quarto preview` and `quarto render`; otherwise
+# every post shows up twice in the blog list. babelquarto builds them separately.
+project:
+  render:
+    - "*.qmd"
+    - "!*.es.qmd"
+
 website:
   navbar:
     left:

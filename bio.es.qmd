@@ -19,8 +19,8 @@ Encuentra mis [talleres](blog/index.qmd#category=Taller), [clases](blog/index.qm
 
 ## Formación
 
-- **Maestría** en Investigación Epidemiológica (UPCH, 2018), con una tesis sobre [movilidad humana e historia de la malaria](https://github.com/avallecam/movmal) en la Amazonía peruana.
-- **Licenciatura** en Genética y Biotecnología (UNMSM, 2015), con una tesis sobre [respuestas de anticuerpos en malaria vivax severa](https://github.com/avallecam/abnomic) usando microarreglos de proteínas.
+- **Maestría** en Investigación Epidemiológica (UPCH, 2018), con un proyecto de tesis sobre [movilidad humana e historia de la malaria](https://github.com/avallecam/movmal) en la Amazonía peruana.
+- **Bachiller** en Genética y Biotecnología (UNMSM, 2015), con un proyecto de tesis sobre [respuestas de anticuerpos en malaria vivax severa](https://github.com/avallecam/abnomic) usando microarreglos de proteínas.
 - Formado en **computación científica** aplicada a la genética y biotecnología, y en **estadística aplicada** a la epidemiología.
 
 ## Habilidades
