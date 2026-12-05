@@ -46,7 +46,7 @@ If everything is in sync, say so and stop. The script compares structure, not me
 **Copy exactly**
 
 - `date`, `image`, and every YAML key and option
-- URLs, email addresses, image paths and attributes such as `{ width=60% }`
+- URLs, email addresses, image paths and attributes such as `{ width=60% }`. Exception: the CV link, which is `cv-andree_vallecampos.pdf` in English and `cv-andree_vallecampos-es.pdf` in Spanish. Links like this are listed in `urls` in `scripts/check.R`
 - Internal link targets: keep `bio.qmd`, never `bio.es.qmd`. The build renames the files.
 - Emojis, `{package}` names, code, shortcodes such as `{{< ai orcid >}}`, `:::` blocks and button classes
 - Order and number of headings, paragraphs and list items

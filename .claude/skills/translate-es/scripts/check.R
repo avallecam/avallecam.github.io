@@ -9,6 +9,12 @@ categories <- c(
   Workshop = "Taller", Lecture = "Clase", Talk = "Charla", Interview = "Entrevista"
 )
 
+# Links that point to a different file in each language (English = Spanish)
+urls <- c(
+  "https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos.pdf" =
+    "https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos-es.pdf"
+)
+
 git <- function(...) {
   out <- suppressWarnings(system2("git", shQuote(c("-c", "core.quotepath=off", ...)),
                                   stdout = TRUE, stderr = FALSE))
@@ -64,21 +70,23 @@ parts <- function(file, english) {
   }
   cats <- trimws(strsplit(gsub("[][\"']", "", field("categories")), ",")[[1]])
   anchors <- matches("(?<=#category=)[^)\\s]+", prose)
+  links <- sub("[).,;>]+$", "", matches("https?://[^\\s)>\"]+", prose))
   if (english) {
-    translate <- function(x) {
-      known <- x %in% names(categories)
-      x[known] <- categories[x[known]]
+    translate <- function(x, dict) {
+      known <- x %in% names(dict)
+      x[known] <- dict[x[known]]
       x
     }
-    cats <- translate(cats)
-    anchors <- translate(anchors)
+    cats <- translate(cats, categories)
+    anchors <- translate(anchors, categories)
+    links <- translate(links, urls)
   }
   list(
     date = field("date"),
     image = field("image"),
     categories = sort(unname(cats)),
     "category links" = sort(unname(anchors)),
-    URLs = sort(sub("[).,;>]+$", "", matches("https?://[^\\s)>\"]+", prose))),
+    URLs = sort(unname(links)),
     "page links" = sort(matches("(?<=\\]\\()[^)#\\s]+\\.qmd", prose)),
     "figures and attributes" = matches("!\\[[^]]*\\]\\([^)]*\\)(\\{[^}]*\\})?", prose),
     "heading levels" = matches("^#+(?= )", prose),

@@ -13,7 +13,7 @@ about:
       href: https://github.com/avallecam
     - icon: file-earmark-pdf
       text: CV
-      href: https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos.pdf
+      href: https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos-es.pdf
 ---
 
 ¡Hola! Soy Andree, un epidemiólogo peruano que trabaja en **analítica de brotes**, serología y ciencia de datos en salud. Conecto la epidemiología con los métodos cuantitativos para hacer la respuesta a brotes más accesible a través de la enseñanza y la ciencia abierta.
