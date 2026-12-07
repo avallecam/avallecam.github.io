@@ -12,12 +12,12 @@ about:
       text: GitHub
       href: https://github.com/avallecam
     - icon: file-earmark-pdf
-      text: CV
+      text: CV (EN)
       href: https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos.pdf
 ---
 
 ::: {.lang-note}
-También en español: [este sitio](https://avallecam.github.io/es/) · [mi CV](https://github.com/avallecam/resume/raw/main/cv-andree_vallecampos-es.pdf)
+También en español: [este sitio y CV](https://avallecam.github.io/es/)
 :::
 
 Hi! I'm Andree, an epidemiologist from Peru working in **outbreak analytics**, serology, and health data science. I bridge epidemiology and quantitative methods to make outbreak response more accessible through teaching and open science.
