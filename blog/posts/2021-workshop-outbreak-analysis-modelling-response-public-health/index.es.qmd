@@ -1,0 +1,15 @@
+---
+title: "Curso Internacional en Análisis de Brotes, Modelamiento y Respuesta en Salud Pública (Colombia y Perú)"
+date: "2021-06-24"
+categories: [Taller]
+image: ../../../figure/2021-dge-course-outbreak-analysis-modelling.jpg
+---
+
+Fui uno de los docentes del "Curso Internacional en Análisis de Brotes, Modelamiento y Respuesta en Salud Pública, Colombia y Perú 2021", realizado en línea del 24 de junio al 9 de julio de 2021. El curso fue organizado por el CDC Perú (Ministerio de Salud), la Pontificia Universidad Javeriana, la Universidad Peruana Cayetano Heredia, el Imperial College London y el R Epidemics Consortium (RECON) para fortalecer la capacidad de respuesta y análisis de datos a nivel regional. Los participantes aprendieron a aplicar e interpretar modelos matemáticos siguiendo las mejores prácticas disponibles para describir brotes y epidemias, trabajando con los tutoriales en español de RECON learn.
+
+![](../../../figure/2021-dge-course-outbreak-analysis-modelling.jpg){ width=60% }
+
+Enlaces a los materiales:
+
+- 📰 noticia del CDC Perú: https://www.dge.gob.pe/portalnuevo/informacion-publica/prensa/curso-internacional-en-analisis-de-brotes-modelamiento-y-respuesta-en-salud-publica/
+- 📘 tutoriales (RECON learn, en español): https://www.reconlearn.org/topics/spanish

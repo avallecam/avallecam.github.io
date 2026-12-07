@@ -1,0 +1,15 @@
+---
+title: "[ES] International course on outbreak analysis, modelling and response in public health (Colombia and Peru)"
+date: "2021-06-24"
+categories: [Workshop]
+image: ../../../figure/2021-dge-course-outbreak-analysis-modelling.jpg
+---
+
+I was one of the instructors of the "Curso Internacional en Análisis de Brotes, Modelamiento y Respuesta en Salud Pública, Colombia y Perú 2021", held online from 24 June to 9 July 2021. The course was organised by CDC Peru (Ministry of Health), the Pontificia Universidad Javeriana, the Universidad Peruana Cayetano Heredia, Imperial College London and the R Epidemics Consortium (RECON) to strengthen outbreak response and data analysis capacity in the region. Participants learned to apply and interpret mathematical models following the best available practices to describe outbreaks and epidemics, working through the Spanish tutorials of RECON learn.
+
+![](../../../figure/2021-dge-course-outbreak-analysis-modelling.jpg){ width=60% }
+
+Links to materials:
+
+- 📰 CDC Peru news: https://www.dge.gob.pe/portalnuevo/informacion-publica/prensa/curso-internacional-en-analisis-de-brotes-modelamiento-y-respuesta-en-salud-publica/
+- 📘 tutorials (RECON learn, Spanish): https://www.reconlearn.org/topics/spanish
