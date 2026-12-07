@@ -1,24 +1,10 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Sobre mí",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Andree Valle-Campos",
     "section": "",
-    "text": "Fui nadador (carril #5);\nTengo una lista de reproducción de música peruana;\nDe vez en cuando toco guitarra y piano;\nAprecio visitar galerías de arte, hallazgos inesperados ocurren;\nMe interesé en la biología física a partir de: goodwin, bejan, leibler;\nDisfruto leer materialismo dialéctico: politzer, fromm, engels;\nAmo leer prosa poética: oswaldo reynoso, martin adan;\nMe gusta escuchar radiohead, apparat, niños sin smartphones;\n¡También me gusta escuchar a domΔ y el avant trap peruano!\nEstoy aprendiendo a diseñar salidas accesibles."
-  },
-  {
-    "objectID": "about.html#sobre-mí",
-    "href": "about.html#sobre-mí",
-    "title": "Sobre mí",
-    "section": "",
-    "text": "Fui nadador (carril #5);\nTengo una lista de reproducción de música peruana;\nDe vez en cuando toco guitarra y piano;\nAprecio visitar galerías de arte, hallazgos inesperados ocurren;\nMe interesé en la biología física a partir de: goodwin, bejan, leibler;\nDisfruto leer materialismo dialéctico: politzer, fromm, engels;\nAmo leer prosa poética: oswaldo reynoso, martin adan;\nMe gusta escuchar radiohead, apparat, niños sin smartphones;\n¡También me gusta escuchar a domΔ y el avant trap peruano!\nEstoy aprendiendo a diseñar salidas accesibles."
-  },
-  {
-    "objectID": "about.html#por-qué-avallecam",
-    "href": "about.html#por-qué-avallecam",
-    "title": "Sobre mí",
-    "section": "¿Por qué “avallecam”?",
-    "text": "¿Por qué “avallecam”?\n\nSignifica andree valle campos.\nUsé cam intencionalmente por ser #tusan"
+    "text": "Also in English: this site and CV\n\n¡Hola! Soy Andree, un epidemiólogo peruano que trabaja en analítica de brotes, serología y ciencia de datos en salud. Conecto la epidemiología con los métodos cuantitativos para hacer la respuesta a brotes más accesible a través de la enseñanza y la ciencia abierta.\nMás recientemente, en la London School of Hygiene & Tropical Medicine (LSHTM), desarrollé y organicé el curso corto de analítica de brotes y modelamiento aplicado en R, a partir de los tutoriales y guías prácticas que escribí para el proyecto Epiverse-TRACE. He capacitado a más de 300 epidemiólogos en cinco continentes.\nTambién desarrollo y contribuyo a paquetes de R que ayudan a los epidemiólogos de campo a analizar listas de casos, encuestas de contactos sociales y datos serológicos para producir estimaciones y escenarios en tiempo real. Estoy abierto a consultorías y puestos en epidemiología de enfermedades infecciosas y capacitación, en el Perú o de forma remota. Conversemos."
   },
   {
     "objectID": "resources.html",
@@ -56,53 +42,18 @@
     "text": "Otras contribuciones\n\nUna cheatsheet de código llena de ejemplos reproducibles en GitHub Gist.\nRespuestas para la comunidad de Stack Overflow.\nEnlaces útiles sobre muchos temas en un tablero de Trello público.\n\n\n← Publicaciones"
   },
   {
-    "objectID": "blog/posts/2025-talk-epiverse-trace-outbreak-analytics-bma/index.html",
-    "href": "blog/posts/2025-talk-epiverse-trace-outbreak-analytics-bma/index.html",
-    "title": "[EN] Epiverse-TRACE: analítica de brotes y modelamiento aplicado de enfermedades infecciosas",
+    "objectID": "blog/posts/2019-talk-applied-epidemiology/index.html",
+    "href": "blog/posts/2019-talk-applied-epidemiology/index.html",
+    "title": "R aplicado a la epidemiología",
     "section": "",
-    "text": "Junto con Abdoelnaser Degoot, y con la moderación de Emmanuel J. Dansu, di en inglés el cuarto webinar trimestral de 2025 de la Black in Mathematics Association (BMA). Presentamos Epiverse-TRACE y la brecha que cubre en el ecosistema de R para la respuesta a brotes. Luego programamos en vivo un modelo SEIR-V para mostrar cómo funcionan juntos los paquetes: {epidemics}, {EpiEstim}, {epiparameter} y {socialmixr}. Los materiales están disponibles abajo: la grabación, con recursos en la descripción del video.\n\nEnlaces a los materiales:\n\n📺 grabación: https://www.youtube.com/watch?v=FSsXIBG_nwI\n💬 publicación de Epiverse-TRACE en LinkedIn: https://www.linkedin.com/posts/epiverse-trace_bma-q4webinar-25-epiverse-trace-for-outbreak-activity-7404155372695064576-NzXA"
+    "text": "Di una charla sobre R aplicado a la epidemiología durante la Semana de la Epidemiología, en septiembre de 2019. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://speakerdeck.com/avallecam/r-aplicado-a-epidemiologia\n🍿 video: https://youtu.be/C3Yqw883jrs\n🍲 repo: https://avallecam.github.io/epiapli2019/"
   },
   {
-    "objectID": "blog/posts/2019-workshop-epidemiological-analysis/index.html",
-    "href": "blog/posts/2019-workshop-epidemiological-analysis/index.html",
-    "title": "Análisis epidemiológico en R",
+    "objectID": "blog/posts/2022-lecture-introduction-geospatial-visualization/index.html",
+    "href": "blog/posts/2022-lecture-introduction-geospatial-visualization/index.html",
+    "title": "[EN] Introducción a la visualización geoespacial",
     "section": "",
-    "text": "Dicté un taller sobre análisis epidemiológico en R, como parte del curso Análisis Epidemiológico usando R. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://avallecam.github.io/epistat2019/r02.html\n🍲 repo: https://avallecam.github.io/epistat2019/"
-  },
-  {
-    "objectID": "blog/posts/2021-workshop-introduction-statistical-analysis-epidemics/index.html",
-    "href": "blog/posts/2021-workshop-introduction-statistical-analysis-epidemics/index.html",
-    "title": "Introducción al análisis estadístico de epidemias",
-    "section": "",
-    "text": "Dicté un taller de introducción al análisis estadístico de epidemias, basado en las prácticas de respuesta a brotes en tiempo real de RECON learn. Los materiales están disponibles abajo: diapositivas y un tutorial.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/cursoepidemias-analisisbrote\n⚒️ tutorial: https://www.reconlearn.org/post/real-time-response-1-spanish.html"
-  },
-  {
-    "objectID": "blog/posts/2020-lecture-algorithms-detection-aberrations-epidemiological-surveillance/index.html",
-    "href": "blog/posts/2020-lecture-algorithms-detection-aberrations-epidemiological-surveillance/index.html",
-    "title": "Algoritmos para la detección de aberraciones en la vigilancia epidemiológica",
-    "section": "",
-    "text": "Dicté una clase sobre algoritmos para detectar aberraciones en datos de vigilancia epidemiológica. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://avallecam.github.io/episurv2020/0101-surveillance.html\n🍲 repo: https://github.com/avallecam/episurv2020/blob/main/0101-surveillance.Rmd"
-  },
-  {
-    "objectID": "blog/posts/2017-lecture-gene-regulatory-networks-graph-theory/index.html",
-    "href": "blog/posts/2017-lecture-gene-regulatory-networks-graph-theory/index.html",
-    "title": "Redes reguladoras de genes utilizando teoría de grafos y autómatas finitos",
-    "section": "",
-    "text": "Dicté clases sobre redes reguladoras de genes utilizando teoría de grafos y autómatas finitos, para el curso de Biomatemática de la UNMSM (2015-2017). Los materiales están disponibles abajo: diapositivas, un tutorial y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/biomath2017_\n⚒️ tutorial: https://github.com/avallecam/gene_regulatory_networks/blob/main/GRN_py/UNAM_mat2.ipynb\n🍲 repo: https://github.com/avallecam/gene_regulatory_networks"
-  },
-  {
-    "objectID": "blog/posts/2020-talk-hypothesis-testing-nonparametric-statistical-methods/index.html",
-    "href": "blog/posts/2020-talk-hypothesis-testing-nonparametric-statistical-methods/index.html",
-    "title": "Pruebas de hipótesis con métodos estadísticos no paramétricos",
-    "section": "",
-    "text": "Di una charla sobre pruebas de hipótesis con métodos estadísticos no paramétricos. Los materiales están disponibles abajo: diapositivas y una grabación en video.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/noparam2020\n🍿 video: https://youtu.be/1MTt1Ro-OP4"
-  },
-  {
-    "objectID": "blog/posts/2023-talk-good-practices-reproducible-analysis-epimodelac/index.html",
-    "href": "blog/posts/2023-talk-good-practices-reproducible-analysis-epimodelac/index.html",
-    "title": "Buenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes",
-    "section": "",
-    "text": "Di una charla en el Curso Internacional de Análisis de Brotes y Modelamiento en Salud Pública (EpiModelac 2023) en Bogotá, Colombia, dirigido por la Pontificia Universidad Javeriana como parte de Epiverse-TRACE LAC. En el segundo día del curso, dedicado a estadística y métodos para la respuesta a brotes, presenté buenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes y epidemias. Los materiales están disponibles abajo: un tutorial y la página del curso.\n\nEnlaces a los materiales:\n\n📘 tutorial: https://epiverse-trace.github.io/research-compendium/\n🏫 curso: https://epiverse-trace.github.io/epimodelac/\n💬 publicación de Epiverse-TRACE: https://x.com/Epiverse_TRACE/status/1732870364248654020"
+    "text": "Elaboré y presenté en inglés una lección sobre visualización geoespacial en R para The GRAPH Courses. Cubre la manipulación de datos y la elaboración de mapas con {ggplot2} y {sf}: mapas temáticos y de densidad, shapefiles, límites de países y administrativos con {geoboundaries}, elementos físicos (carreteras, ríos, edificios), etiquetas, escalas y flechas de norte, y flujos de trabajo SIG reproducibles. Los materiales están disponibles abajo: la página del curso y una lista de videos.\n\nEnlaces a los materiales:\n\n📚 curso: https://thegraphcourses.org/courses/geospatial-viz/\n📺 lista de videos (7 videos): https://www.youtube.com/playlist?list=PLkkleDPMR2sUBWvaj6tqd69tWbX7XBghh"
   },
   {
     "objectID": "blog/posts/2020-talk-causal-questions-hypothetical-interventions/index.html",
@@ -112,18 +63,11 @@
     "text": "Di una charla sobre preguntas causales para intervenciones hipotéticas. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/casual_question"
   },
   {
-    "objectID": "blog/posts/2021-workshop-introduction-rstudio/index.html",
-    "href": "blog/posts/2021-workshop-introduction-rstudio/index.html",
-    "title": "Introducción a R y RStudio",
+    "objectID": "blog/posts/2025-talk-good-practices-reproducible-analysis-uchile/index.html",
+    "href": "blog/posts/2025-talk-good-practices-reproducible-analysis-uchile/index.html",
+    "title": "Buenas prácticas para un análisis reproducible, abierto y sostenible de datos de epidemias",
     "section": "",
-    "text": "Dicté un taller en español de introducción a R y RStudio, basado en una práctica introductoria de RECON learn. Los materiales están disponibles abajo: diapositivas y un tutorial.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/cursoepidemia-intror\n⚒️ tutorial: https://www.reconlearn.org/post/practical-intror-spanish.html"
-  },
-  {
-    "objectID": "blog/posts/2021-talk-introduction-spatial-analysis/index.html",
-    "href": "blog/posts/2021-talk-introduction-spatial-analysis/index.html",
-    "title": "Introducción al análisis espacial",
-    "section": "",
-    "text": "Di una charla de introducción al análisis espacial. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/espacial2021"
+    "text": "Di un seminario en la Escuela de Salud Pública de la Universidad de Chile, en Santiago, organizado por el Grupo de Ciencia de Datos en Salud Pública (CDSP). Respondió tres preguntas: por qué usar Git, qué es el control de versiones y cómo usarlo en epidemiología. Se enfocó en prácticas reproducibles, sostenibles y abiertas que se aprenden rápido y rinden frutos una vez dominadas, para el software usado en investigación y en la respuesta a brotes. En torno al seminario, también dicté un taller práctico de R el 22 y 24 de abril. Los materiales están disponibles abajo: las grabaciones.\n\nEnlaces a los materiales:\n\n📺 grabación del seminario: https://www.youtube.com/live/dCvWvT8azRg\n📺 grabaciones del taller: https://www.youtube.com/live/qIx9cizVeTE y https://www.youtube.com/live/y57VHe9MrF8\n📅 página del evento: https://saludpublica.uchile.cl/agenda/225936/seminario-buenas-practicas-para-un-analisis-reproducible\n💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_por-qu%C3%A9-usar-git-qu%C3%A9-es-el-control-de-activity-7319058042501709824-11vS"
   },
   {
     "objectID": "blog/posts/2019-talk-changes-morbidity-mortality-profiles-peru/index.html",
@@ -133,39 +77,11 @@
     "text": "Presenté un resumen sobre los cambios en los perfiles de morbilidad y mortalidad del Perú (2002-2016), con aplicaciones de R y el paquete cdcper. Los materiales están disponibles abajo: el resumen publicado.\n\nEnlaces a los materiales:\n\n🍲 resumen: https://rpmesp.ins.gob.pe/rpmesp/article/view/5178"
   },
   {
-    "objectID": "blog/posts/2021-lecture-data-analysis-epidemiological-surveillance-ii/index.html",
-    "href": "blog/posts/2021-lecture-data-analysis-epidemiological-surveillance-ii/index.html",
-    "title": "Análisis de datos en vigilancia epidemiológica II: análisis espacial",
+    "objectID": "blog/posts/2019-talk-epidemiological-analysis-epidemic-guillain-barr/index.html",
+    "href": "blog/posts/2019-talk-epidemiological-analysis-epidemic-guillain-barr/index.html",
+    "title": "Análisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú",
     "section": "",
-    "text": "Dicté una clase sobre análisis de datos en vigilancia epidemiológica, enfocada en el análisis espacial. Los materiales están disponibles abajo: diapositivas y un tutorial.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: http://bit.ly/episurv2021parte2\n⚒️ tutorial: https://rpubs.com/avallecam/episurv2021parte2"
-  },
-  {
-    "objectID": "blog/posts/2025-workshop-outbreak-analytics-modelling-mrc-uganda/index.html",
-    "href": "blog/posts/2025-workshop-outbreak-analytics-modelling-mrc-uganda/index.html",
-    "title": "[EN] Analítica de brotes y modelamiento aplicado con R (MRC/UVRI & LSHTM Uganda)",
-    "section": "",
-    "text": "Fui el instructor principal de un taller práctico de fortalecimiento de capacidades de dos semanas sobre analítica de brotes y modelamiento aplicado con R, organizado por la MRC/UVRI & LSHTM Uganda Research Unit en Entebbe, Uganda, del 11 al 22 de agosto de 2025. Los participantes usaron herramientas de Epiverse-TRACE para investigar y responder a brotes de enfermedades. Los materiales están disponibles abajo: los tutoriales.\n\nEnlaces a los materiales:\n\n📘 tutoriales: https://epiverse-trace.github.io/learn\n💬 convocatoria de MRC Uganda: https://x.com/MRC_Uganda/status/1932699086987071498"
-  },
-  {
-    "objectID": "blog/posts/2019-talk-cdcper-data-report-visualization-cdc/index.html",
-    "href": "blog/posts/2019-talk-cdcper-data-report-visualization-cdc/index.html",
-    "title": "cdcper: reporte y visualización de datos en CDC Perú usando R",
-    "section": "",
-    "text": "Di una charla sobre cdcper, un paquete de R para el reporte y la visualización de datos en el CDC Perú. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://speakerdeck.com/avallecam/cdcper-reporte-y-visualizacion-de-datos-en-cdc-peru-usando-r"
-  },
-  {
-    "objectID": "blog/posts/2025-interview-reproducibility-data-analysis-uchile/index.html",
-    "href": "blog/posts/2025-interview-reproducibility-data-analysis-uchile/index.html",
-    "title": "Entrevista: prácticas para proyectos de análisis de datos más reproducibles",
-    "section": "",
-    "text": "Después del seminario y el taller en la Escuela de Salud Pública de la Universidad de Chile, respondí cuatro preguntas sobre cómo hacer más reproducibles los proyectos de análisis de datos. Recomendé tres prácticas: el paquete {rcompendium} para estructurar un proyecto, {renv} para registrar las versiones de los paquetes y un README que explique qué hace el análisis y cómo reutilizarlo. También conversamos sobre cómo compartir el código de análisis cuando los datos son restringidos, y sobre qué limita la interoperabilidad de datos entre los sistemas públicos y privados.\nGracias al Grupo de Ciencia de Datos en Salud Pública y a la Escuela de Salud Pública por la invitación. También conocí el enfoque transdisciplinario de la escuela y de la Facultad de Medicina.\n\nEnlaces a los materiales:\n\n📰 entrevista: https://saludpublica.uchile.cl/noticias/227671\n💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_cuatro-reproducibilidad-transdisciplinar-activity-7323522611882127361-CmhM"
-  },
-  {
-    "objectID": "blog/posts/2020-talk-analysis-multiple-epidemics-prevalences-purrr/index.html",
-    "href": "blog/posts/2020-talk-analysis-multiple-epidemics-prevalences-purrr/index.html",
-    "title": "Análisis de #epidemias múltiples y prevalencias con R y purrr",
-    "section": "",
-    "text": "Di una charla en el Laboratorio de Innovación en Salud (BBS) sobre el análisis de múltiples epidemias y prevalencias con R y purrr. Los materiales están disponibles abajo: diapositivas y una grabación en video.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/bbslisepi\n🍿 video: https://youtu.be/mxX8tDmC45E"
+    "text": "Presenté un póster sobre el análisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú. Los materiales están disponibles abajo: el póster y el repositorio de código.\n\n\n\n\n\nEnlaces a los materiales:\n\n💾 (mejor) póster: https://raw.githubusercontent.com/avallecam/cdcperu-gt_investigacion/master/20191120-poster-SGB-INSv3.jpg\n🍲 repo: https://avallecam.github.io/cdcperu-gt_investigacion/"
   },
   {
     "objectID": "blog/posts/2021-lecture-data-analysis-epidemiological-surveillance-i/index.html",
@@ -175,67 +91,25 @@
     "text": "Dicté una clase sobre análisis de datos en vigilancia epidemiológica: persona, lugar, tiempo y curva epidémica. Los materiales están disponibles abajo: un tutorial y un tutorial adicional.\n\nEnlaces a los materiales:\n\n⚒️ tutorial: https://rpubs.com/avallecam/episurv2021parte1\n⚒️ extra: canal endémico https://rpubs.com/avallecam/episurv2021"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Andree Valle-Campos",
+    "objectID": "blog/posts/2020-talk-analysis-multiple-epidemics-prevalences-purrr/index.html",
+    "href": "blog/posts/2020-talk-analysis-multiple-epidemics-prevalences-purrr/index.html",
+    "title": "Análisis de #epidemias múltiples y prevalencias con R y purrr",
     "section": "",
-    "text": "¡Hola! Soy Andree, un epidemiólogo peruano que trabaja en analítica de brotes, serología y ciencia de datos en salud. Conecto la epidemiología con los métodos cuantitativos para hacer la respuesta a brotes más accesible a través de la enseñanza y la ciencia abierta.\nMás recientemente, en la London School of Hygiene & Tropical Medicine (LSHTM), desarrollé y organicé el curso corto de analítica de brotes y modelamiento aplicado en R, a partir de los tutoriales y guías prácticas que escribí para el proyecto Epiverse-TRACE. He capacitado a más de 300 epidemiólogos en cinco continentes.\nTambién desarrollo y contribuyo a paquetes de R que ayudan a los epidemiólogos de campo a analizar listas de casos, encuestas de contactos sociales y datos serológicos para producir estimaciones y escenarios en tiempo real. Estoy abierto a consultorías y puestos en epidemiología de enfermedades infecciosas y capacitación, en el Perú o de forma remota. Conversemos."
+    "text": "Di una charla en el Laboratorio de Innovación en Salud (BBS) sobre el análisis de múltiples epidemias y prevalencias con R y purrr. Los materiales están disponibles abajo: diapositivas y una grabación en video.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/bbslisepi\n🍿 video: https://youtu.be/mxX8tDmC45E"
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publicaciones",
+    "objectID": "blog/posts/2017-lecture-gene-regulatory-networks-graph-theory/index.html",
+    "href": "blog/posts/2017-lecture-gene-regulatory-networks-graph-theory/index.html",
+    "title": "Redes reguladoras de genes utilizando teoría de grafos y autómatas finitos",
     "section": "",
-    "text": "[Editorial] Ciencia de datos en salud: aplicaciones en el CDC Perú (2019)\n[Opinión] Datos y transparencia para luchar contra el coronavirus (2020)"
+    "text": "Dicté clases sobre redes reguladoras de genes utilizando teoría de grafos y autómatas finitos, para el curso de Biomatemática de la UNMSM (2015-2017). Los materiales están disponibles abajo: diapositivas, un tutorial y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/biomath2017_\n⚒️ tutorial: https://github.com/avallecam/gene_regulatory_networks/blob/main/GRN_py/UNAM_mat2.ipynb\n🍲 repo: https://github.com/avallecam/gene_regulatory_networks"
   },
   {
-    "objectID": "publications.html#escritos",
-    "href": "publications.html#escritos",
-    "title": "Publicaciones",
+    "objectID": "blog/posts/2019-talk-human-mobility-malaria-history-periurban/index.html",
+    "href": "blog/posts/2019-talk-human-mobility-malaria-history-periurban/index.html",
+    "title": "[EN] Movilidad humana e historia de la malaria en una comunidad periurbana de la Amazonía peruana",
     "section": "",
-    "text": "[Editorial] Ciencia de datos en salud: aplicaciones en el CDC Perú (2019)\n[Opinión] Datos y transparencia para luchar contra el coronavirus (2020)"
-  },
-  {
-    "objectID": "publications.html#charlas",
-    "href": "publications.html#charlas",
-    "title": "Publicaciones",
-    "section": "Charlas",
-    "text": "Charlas\nLas diapositivas y grabaciones de mis charlas están reunidas en el blog."
-  },
-  {
-    "objectID": "publications.html#publicaciones-académicas",
-    "href": "publications.html#publicaciones-académicas",
-    "title": "Publicaciones",
-    "section": "Publicaciones académicas",
-    "text": "Publicaciones académicas\nLa lista completa está disponible en  ORCID y  Google Scholar.\n\n\n\n\n\n\n\n\n\n\n\nTítulo\nRevista\nAño\nCitas\n\n\n\n\nUnravelling heterogeneous malaria transmission dynamics in the Peruvian Amazon: insights from a cross-sectional survey\nMalaria Journal\n2024\n8\n\n\nClinical features of Guillain–Barré syndrome and factors associated with mortality during the 2019 outbreak in Peru\nJournal of Neurology\n2022\n10\n\n\nPerfiles hematológicos en pacientes infectados con malaria en un área endémica del Perú\nRevista Peruana de Medicina Experimental y Salud Publica\n2022\n1\n\n\nSARS-CoV-2 prevalence associated to low socioeconomic status and overcrowding in an LMIC megacity: A population-based seroepidemiological survey in Lima, Peru\nEClinicalMedicine\n2021\n90\n\n\nMetodologías cuantitativas: Cálculo del tamaño de muestra con STATA y R\nRevista del Cuerpo Médico del HNAAA\n2020\n155\n\n\nEarly transmission dynamics of COVID-19 in a southern hemisphere setting: Lima-Peru: February 29th–March 30th, 2020.\nInfectious Disease Modelling\n2020\n121\n\n\nMalaria Transmission and Spillover across the Peru–Ecuador Border: A Spatiotemporal Analysis\nInternational Journal of Environmental Research and Public Health\n2020\n36\n\n\nRecomendaciones para describir de forma adecuada una curva epidémica de COVID-19\nRevista Peruana de Medicina Experimental y Salud Pública\n2020\n6\n\n\nIgG subclass responses to excreted-secreted antigens of Plasmodium falciparum in a low-transmission malaria area of the Peruvian Amazon\nMalaria journal\n2018\n14\n\n\n\n\n\n\n← Bio Recursos →"
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "[EN] Analítica de brotes y modelamiento aplicado en R: curso corto de la LSHTM\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Epiverse-TRACE: analítica de brotes y modelamiento aplicado de enfermedades infecciosas\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Analítica de brotes y modelamiento aplicado con R (MRC/UVRI & LSHTM Uganda)\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\nEpiverse-TRACE: un ecosistema de software colaborativo para analizar datos y simular escenarios en la respuesta a brotes\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\nEntrevista: prácticas para proyectos de análisis de datos más reproducibles\n\n\n\nEntrevista\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\nBuenas prácticas para un análisis reproducible, abierto y sostenible de datos de epidemias\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Analítica de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\n\n\n\n\n\n\n\n\nBuenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2023\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Introducción a la visualización geoespacial\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2022\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de datos en vigilancia epidemiológica I: persona, lugar, tiempo y curva epidémica\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nVisualización de datos de salud pública y epidemiología de campo\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de datos en vigilancia epidemiológica II: análisis espacial\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción al uso de proyectos en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción al análisis espacial\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción a R y RStudio\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] serosurvey: encuestas serológicas y estimación de la prevalencia bajo clasificación errónea\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción a ggplot2\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción al análisis estadístico de epidemias\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de #epidemias múltiples y prevalencias con R y purrr\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nPreguntas causales para intervenciones hipotéticas\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nPruebas de hipótesis con métodos estadísticos no paramétricos\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nAlgoritmos para la detección de aberraciones en la vigilancia epidemiológica\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de microarreglos con Tidyverse y Bioconductor\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nR aplicado a la epidemiología\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\ncdcper: reporte y visualización de datos en CDC Perú usando R\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nModelos lineales en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nEstadística inferencial en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\n[resumen] Cambios en los perfiles de morbilidad y mortalidad en el Perú (2002-2016). Aplicaciones con R y el paquete cdcper\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Movilidad humana e historia de la malaria en una comunidad periurbana de la Amazonía peruana\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis epidemiológico en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nRedes reguladoras de genes utilizando teoría de grafos y autómatas finitos\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2017\n\n\n\n\n\n\n\n\n\n\n\n\nCiencia reproducible y análisis de microarreglos\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2017\n\n\n\n\n\n\n\n\n\n\n\n\nTardígrados y bioinformática en la transferencia horizontal de genes\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2016\n\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "blog/posts/2019-workshop-microarray-analysis-tidyverse-bioconductor/index.html",
-    "href": "blog/posts/2019-workshop-microarray-analysis-tidyverse-bioconductor/index.html",
-    "title": "Análisis de microarreglos con Tidyverse y Bioconductor",
-    "section": "",
-    "text": "Dicté un taller sobre análisis de microarreglos con Tidyverse y Bioconductor. Los materiales están disponibles abajo: el repositorio de código.\n\nEnlaces a los materiales:\n\n🍲 repo: https://github.com/avallecam/bioinfo2019"
-  },
-  {
-    "objectID": "blog/posts/2019-talk-applied-epidemiology/index.html",
-    "href": "blog/posts/2019-talk-applied-epidemiology/index.html",
-    "title": "R aplicado a la epidemiología",
-    "section": "",
-    "text": "Di una charla sobre R aplicado a la epidemiología durante la Semana de la Epidemiología, en septiembre de 2019. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://speakerdeck.com/avallecam/r-aplicado-a-epidemiologia\n🍿 video: https://youtu.be/C3Yqw883jrs\n🍲 repo: https://avallecam.github.io/epiapli2019/"
-  },
-  {
-    "objectID": "blog/posts/2025-talk-good-practices-reproducible-analysis-uchile/index.html",
-    "href": "blog/posts/2025-talk-good-practices-reproducible-analysis-uchile/index.html",
-    "title": "Buenas prácticas para un análisis reproducible, abierto y sostenible de datos de epidemias",
-    "section": "",
-    "text": "Di un seminario en la Escuela de Salud Pública de la Universidad de Chile, en Santiago, organizado por el Grupo de Ciencia de Datos en Salud Pública (CDSP). Respondió tres preguntas: por qué usar Git, qué es el control de versiones y cómo usarlo en epidemiología. Se enfocó en prácticas reproducibles, sostenibles y abiertas que se aprenden rápido y rinden frutos una vez dominadas, para el software usado en investigación y en la respuesta a brotes. En torno al seminario, también dicté un taller práctico de R el 22 y 24 de abril. Los materiales están disponibles abajo: las grabaciones.\n\nEnlaces a los materiales:\n\n📺 grabación del seminario: https://www.youtube.com/live/dCvWvT8azRg\n📺 grabaciones del taller: https://www.youtube.com/live/qIx9cizVeTE y https://www.youtube.com/live/y57VHe9MrF8\n📅 página del evento: https://saludpublica.uchile.cl/agenda/225936/seminario-buenas-practicas-para-un-analisis-reproducible\n💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_por-qu%C3%A9-usar-git-qu%C3%A9-es-el-control-de-activity-7319058042501709824-11vS"
+    "text": "Presenté un póster en inglés en el congreso de la ASTMH sobre movilidad humana e historia de la malaria en una comunidad periurbana de la Amazonía peruana. Los materiales están disponibles abajo: el póster y el repositorio de código.\n\n\n\n\n\nEnlaces a los materiales:\n\n💾 póster: https://raw.githubusercontent.com/avallecam/movmal/master/poster/astmh_poster-ValleAA-20191116.jpg\n🍲 repo: https://github.com/avallecam/movmal"
   },
   {
     "objectID": "blog/posts/2021-lecture-visualizing-public-health-field-epidemiology/index.html",
@@ -259,18 +133,25 @@
     "text": "Dicté un taller sobre estadística inferencial en R, como primer día de un curso de análisis de RNA-seq en el CDC Perú. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://avallecam.github.io/biostat2019/00-biostat2019-slides.html\n🍲 repo: https://avallecam.github.io/biostat2019/"
   },
   {
-    "objectID": "blog/posts/2021-workshop-introduction-use-projects/index.html",
-    "href": "blog/posts/2021-workshop-introduction-use-projects/index.html",
-    "title": "Introducción al uso de proyectos en R",
+    "objectID": "blog/posts/2021-workshop-introduction-rstudio/index.html",
+    "href": "blog/posts/2021-workshop-introduction-rstudio/index.html",
+    "title": "Introducción a R y RStudio",
     "section": "",
-    "text": "Dicté un taller sobre la gestión de proyectos con R projects, como parte del curso introductorio de R del CDC Perú. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/r02proyectos\n🍲 repo: https://cdcperucursos.github.io/cursorcdc1.html"
+    "text": "Dicté un taller en español de introducción a R y RStudio, basado en una práctica introductoria de RECON learn. Los materiales están disponibles abajo: diapositivas y un tutorial.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/cursoepidemia-intror\n⚒️ tutorial: https://www.reconlearn.org/post/practical-intror-spanish.html"
   },
   {
-    "objectID": "blog/posts/2022-lecture-introduction-geospatial-visualization/index.html",
-    "href": "blog/posts/2022-lecture-introduction-geospatial-visualization/index.html",
-    "title": "[EN] Introducción a la visualización geoespacial",
+    "objectID": "blog/posts/2019-talk-cdcper-data-report-visualization-cdc/index.html",
+    "href": "blog/posts/2019-talk-cdcper-data-report-visualization-cdc/index.html",
+    "title": "cdcper: reporte y visualización de datos en CDC Perú usando R",
     "section": "",
-    "text": "Elaboré y presenté en inglés una lección sobre visualización geoespacial en R para The GRAPH Courses. Cubre la manipulación de datos y la elaboración de mapas con {ggplot2} y {sf}: mapas temáticos y de densidad, shapefiles, límites de países y administrativos con {geoboundaries}, elementos físicos (carreteras, ríos, edificios), etiquetas, escalas y flechas de norte, y flujos de trabajo SIG reproducibles. Los materiales están disponibles abajo: la página del curso y una lista de videos.\n\nEnlaces a los materiales:\n\n📚 curso: https://thegraphcourses.org/courses/geospatial-viz/\n📺 lista de videos (7 videos): https://www.youtube.com/playlist?list=PLkkleDPMR2sUBWvaj6tqd69tWbX7XBghh"
+    "text": "Di una charla sobre cdcper, un paquete de R para el reporte y la visualización de datos en el CDC Perú. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://speakerdeck.com/avallecam/cdcper-reporte-y-visualizacion-de-datos-en-cdc-peru-usando-r"
+  },
+  {
+    "objectID": "blog/posts/2019-workshop-microarray-analysis-tidyverse-bioconductor/index.html",
+    "href": "blog/posts/2019-workshop-microarray-analysis-tidyverse-bioconductor/index.html",
+    "title": "Análisis de microarreglos con Tidyverse y Bioconductor",
+    "section": "",
+    "text": "Dicté un taller sobre análisis de microarreglos con Tidyverse y Bioconductor. Los materiales están disponibles abajo: el repositorio de código.\n\nEnlaces a los materiales:\n\n🍲 repo: https://github.com/avallecam/bioinfo2019"
   },
   {
     "objectID": "blog/posts/2026-short-course-outbreak-analytics-modelling-r-lshtm/index.html",
@@ -280,60 +161,25 @@
     "text": "Diseñé y organicé las dos primeras ediciones (2025 y 2026) del curso corto en línea Outbreak Analytics and Applied Modelling in R de la London School of Hygiene & Tropical Medicine (LSHTM). Estas dos cohortes reunieron a participantes de 42 países, que aprendieron en cinco grupos con sesiones por la mañana y por la tarde (hora del Reino Unido) para adaptarse a todas las zonas horarias. Los participantes usan herramientas de Epiverse-TRACE para analizar datos de brotes y construir modelos aplicados en R. Las fechas de la próxima edición se anunciarán pronto.\nMuchas gracias a todos mis colegas de la LSHTM y a cada estudiante que nos confió su aprendizaje. 🙏\n\nEnlaces a los materiales:\n\n🎓 página del curso: https://www.lshtm.ac.uk/study/courses/short-courses/outbreaks-analytics-R\n📘 tutoriales: https://epiverse-trace.github.io/learn\n🗺️ código de la figura: https://github.com/avallecam/epicatador/blob/main/985-promo-soar-2025-2026.R"
   },
   {
-    "objectID": "blog/posts/2019-talk-human-mobility-malaria-history-periurban/index.html",
-    "href": "blog/posts/2019-talk-human-mobility-malaria-history-periurban/index.html",
-    "title": "[EN] Movilidad humana e historia de la malaria en una comunidad periurbana de la Amazonía peruana",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre mí",
     "section": "",
-    "text": "Presenté un póster en inglés en el congreso de la ASTMH sobre movilidad humana e historia de la malaria en una comunidad periurbana de la Amazonía peruana. Los materiales están disponibles abajo: el póster y el repositorio de código.\n\n\n\n\n\nEnlaces a los materiales:\n\n💾 póster: https://raw.githubusercontent.com/avallecam/movmal/master/poster/astmh_poster-ValleAA-20191116.jpg\n🍲 repo: https://github.com/avallecam/movmal"
+    "text": "Fui nadador (carril #5);\nTengo una lista de reproducción de música peruana;\nDe vez en cuando toco guitarra y piano;\nAprecio visitar galerías de arte, hallazgos inesperados ocurren;\nMe interesé en la biología física a partir de: goodwin, bejan, leibler;\nDisfruto leer materialismo dialéctico: politzer, fromm, engels;\nAmo leer prosa poética: oswaldo reynoso, martin adan;\nMe gusta escuchar radiohead, apparat, niños sin smartphones;\n¡También me gusta escuchar a domΔ y el avant trap peruano!\nEstoy aprendiendo a diseñar salidas accesibles."
   },
   {
-    "objectID": "blog/posts/2021-talk-serosurvey-serological-surveys-prevalence-estimation/index.html",
-    "href": "blog/posts/2021-talk-serosurvey-serological-surveys-prevalence-estimation/index.html",
-    "title": "[EN] serosurvey: encuestas serológicas y estimación de la prevalencia bajo clasificación errónea",
+    "objectID": "about.html#sobre-mí",
+    "href": "about.html#sobre-mí",
+    "title": "Sobre mí",
     "section": "",
-    "text": "Di una charla en inglés en useR! 2021 sobre serosurvey, un paquete de R para encuestas serológicas y estimación de la prevalencia bajo clasificación errónea. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/serosurvey-user21\n🍿 video: https://youtu.be/0mugb1mE68g\n🍲 repo: https://github.com/avallecam/serosurvey-user21"
+    "text": "Fui nadador (carril #5);\nTengo una lista de reproducción de música peruana;\nDe vez en cuando toco guitarra y piano;\nAprecio visitar galerías de arte, hallazgos inesperados ocurren;\nMe interesé en la biología física a partir de: goodwin, bejan, leibler;\nDisfruto leer materialismo dialéctico: politzer, fromm, engels;\nAmo leer prosa poética: oswaldo reynoso, martin adan;\nMe gusta escuchar radiohead, apparat, niños sin smartphones;\n¡También me gusta escuchar a domΔ y el avant trap peruano!\nEstoy aprendiendo a diseñar salidas accesibles."
   },
   {
-    "objectID": "blog/posts/2016-lecture-tardigrades-bioinformatics-horizontal-gene-transfer/index.html",
-    "href": "blog/posts/2016-lecture-tardigrades-bioinformatics-horizontal-gene-transfer/index.html",
-    "title": "Tardígrados y bioinformática en la transferencia horizontal de genes",
-    "section": "",
-    "text": "Dicté una clase sobre tardígrados y bioinformática en la transferencia horizontal de genes, para un curso electivo de la carrera de Genética y Biotecnología de la UNMSM. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/tardigate2016"
-  },
-  {
-    "objectID": "blog/posts/2021-workshop-introduction-ggplot2/index.html",
-    "href": "blog/posts/2021-workshop-introduction-ggplot2/index.html",
-    "title": "Introducción a ggplot2",
-    "section": "",
-    "text": "Dicté un taller de introducción a la visualización de datos con ggplot2. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/r08ggplot2\n🍿 video: https://youtu.be/waE31-OG8Ho\n🍲 repo: https://github.com/avallecam/workshop_ggplot2"
-  },
-  {
-    "objectID": "blog/posts/2024-workshop-outbreak-analytics-modelling-gambia/index.html",
-    "href": "blog/posts/2024-workshop-outbreak-analytics-modelling-gambia/index.html",
-    "title": "[EN] Analítica de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)",
-    "section": "",
-    "text": "Fui el instructor principal de la capacitación previa a la cumbre de Epiverse-TRACE “Outbreak Analytics and Applied Modelling with R”, el primer curso de la iniciativa en África. Se realizó en la MRC Unit The Gambia at LSHTM (Fajara) del 25 al 29 de noviembre de 2024, antes de la tercera cumbre anual de Epiverse-TRACE, y fue facilitado por miembros de Epiverse-TRACE del MRCG, la LSHTM y la Pontificia Universidad Javeriana. Durante cinco días, los participantes simularon la transmisión y las intervenciones, limpiaron y visualizaron datos de casos de brotes, accedieron a distribuciones de retrasos, estimaron métricas de transmisión, pronósticos, severidad y superpropagación, y presentaron los desafíos de sus propios datos de brotes. Los materiales están disponibles abajo: el informe de la capacitación (con una foto de todos los participantes), la página del curso y una noticia.\n\nEnlaces a los materiales:\n\n📄 informe de la capacitación: https://doi.org/10.5281/zenodo.14946723\n🏫 página del curso: https://epiverse-trace.github.io/gam-summit/pre-training.html\n📰 noticia de la LSHTM: https://www.lshtm.ac.uk/research/units/mrc-gambia/news/444596/mrcg-lshtm-hosts-3rd-annual-epiverse-summit"
-  },
-  {
-    "objectID": "blog/posts/2019-talk-epidemiological-analysis-epidemic-guillain-barr/index.html",
-    "href": "blog/posts/2019-talk-epidemiological-analysis-epidemic-guillain-barr/index.html",
-    "title": "Análisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú",
-    "section": "",
-    "text": "Presenté un póster sobre el análisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú. Los materiales están disponibles abajo: el póster y el repositorio de código.\n\n\n\n\n\nEnlaces a los materiales:\n\n💾 (mejor) póster: https://raw.githubusercontent.com/avallecam/cdcperu-gt_investigacion/master/20191120-poster-SGB-INSv3.jpg\n🍲 repo: https://avallecam.github.io/cdcperu-gt_investigacion/"
-  },
-  {
-    "objectID": "blog/posts/2017-workshop-reproducible-science-microarray-analysis/index.html",
-    "href": "blog/posts/2017-workshop-reproducible-science-microarray-analysis/index.html",
-    "title": "Ciencia reproducible y análisis de microarreglos",
-    "section": "",
-    "text": "Dicté un taller sobre ciencia reproducible y análisis de microarreglos, como parte de un curso teórico-práctico de Bioinformática. Los materiales están disponibles abajo: diapositivas, un tutorial y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/reproscience-intro\n⚒️ tutorial: https://avallecam.github.io/bioinfo2017/biocmicro.nb.html\n🍲 repo: https://avallecam.github.io/bioinfo2017/"
-  },
-  {
-    "objectID": "blog/posts/2025-talk-epiverse-trace-cdc-peru-livecoding/index.html",
-    "href": "blog/posts/2025-talk-epiverse-trace-cdc-peru-livecoding/index.html",
-    "title": "Epiverse-TRACE: un ecosistema de software colaborativo para analizar datos y simular escenarios en la respuesta a brotes",
-    "section": "",
-    "text": "Di un webinar por invitación del CDC Perú y el Ministerio de Salud del Perú. La charla tuvo dos partes:\n\nUna introducción a la brecha de software que cubre Epiverse-TRACE, cómo aprenderlo y por qué usamos GitHub.\nUna demostración de programación en vivo sobre limpieza y validación de datos, curvas epidémicas, riesgo de letalidad ajustado por tiempo y variabilidad individual de la transmisión (superpropagación) para el rastreo de contactos. Mostró cómo los paquetes de R nuevos y existentes funcionan junto con el tidyverse: {cleanepi}, {linelist}, {incidence2}, {cfr}, {epiparameter}, {epicontacts}, {fitdistrplus} y {superspreading}.\n\n\nEnlaces a los materiales:\n\n📺 grabación (Facebook): https://www.facebook.com/cdcperuminsa/videos/webinar-epiverse-trace-un-ecosistema-de-software-colaborativo-para-analizar-dato/1249834916760814/\n👥 Epiverse-TRACE: https://epiverse-trace.github.io/people.html\n💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_cdcper%C3%BA-livecoding-interoperabilidad-activity-7332170588435664896-6leK"
+    "objectID": "about.html#por-qué-avallecam",
+    "href": "about.html#por-qué-avallecam",
+    "title": "Sobre mí",
+    "section": "¿Por qué “avallecam”?",
+    "text": "¿Por qué “avallecam”?\n\nSignifica andree valle campos.\nUsé cam intencionalmente por ser #tusan"
   },
   {
     "objectID": "bio.html",
@@ -369,5 +215,159 @@
     "title": "Bio",
     "section": "Contacto",
     "text": "Contacto\n\nMi trabajo se ubica en la intersección entre la academia, el sector público y la comunidad de código abierto.\nEscríbeme sobre R en epidemiología, educación en ciencia de datos y modelamiento aplicado.\nCorreo: andree.valle-campos@outlook.com\nLinkedIn: avallecam\n\n\n Publicaciones →"
+  },
+  {
+    "objectID": "blog/posts/2016-lecture-tardigrades-bioinformatics-horizontal-gene-transfer/index.html",
+    "href": "blog/posts/2016-lecture-tardigrades-bioinformatics-horizontal-gene-transfer/index.html",
+    "title": "Tardígrados y bioinformática en la transferencia horizontal de genes",
+    "section": "",
+    "text": "Dicté una clase sobre tardígrados y bioinformática en la transferencia horizontal de genes, para un curso electivo de la carrera de Genética y Biotecnología de la UNMSM. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/tardigate2016"
+  },
+  {
+    "objectID": "blog/posts/2019-workshop-epidemiological-analysis/index.html",
+    "href": "blog/posts/2019-workshop-epidemiological-analysis/index.html",
+    "title": "Análisis epidemiológico en R",
+    "section": "",
+    "text": "Dicté un taller sobre análisis epidemiológico en R, como parte del curso Análisis Epidemiológico usando R. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://avallecam.github.io/epistat2019/r02.html\n🍲 repo: https://avallecam.github.io/epistat2019/"
+  },
+  {
+    "objectID": "blog/posts/2020-talk-hypothesis-testing-nonparametric-statistical-methods/index.html",
+    "href": "blog/posts/2020-talk-hypothesis-testing-nonparametric-statistical-methods/index.html",
+    "title": "Pruebas de hipótesis con métodos estadísticos no paramétricos",
+    "section": "",
+    "text": "Di una charla sobre pruebas de hipótesis con métodos estadísticos no paramétricos. Los materiales están disponibles abajo: diapositivas y una grabación en video.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/noparam2020\n🍿 video: https://youtu.be/1MTt1Ro-OP4"
+  },
+  {
+    "objectID": "blog/posts/2021-lecture-data-analysis-epidemiological-surveillance-ii/index.html",
+    "href": "blog/posts/2021-lecture-data-analysis-epidemiological-surveillance-ii/index.html",
+    "title": "Análisis de datos en vigilancia epidemiológica II: análisis espacial",
+    "section": "",
+    "text": "Dicté una clase sobre análisis de datos en vigilancia epidemiológica, enfocada en el análisis espacial. Los materiales están disponibles abajo: diapositivas y un tutorial.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: http://bit.ly/episurv2021parte2\n⚒️ tutorial: https://rpubs.com/avallecam/episurv2021parte2"
+  },
+  {
+    "objectID": "blog/posts/2021-workshop-introduction-statistical-analysis-epidemics/index.html",
+    "href": "blog/posts/2021-workshop-introduction-statistical-analysis-epidemics/index.html",
+    "title": "Introducción al análisis estadístico de epidemias",
+    "section": "",
+    "text": "Dicté un taller de introducción al análisis estadístico de epidemias, basado en las prácticas de respuesta a brotes en tiempo real de RECON learn. Los materiales están disponibles abajo: diapositivas y un tutorial.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/cursoepidemias-analisisbrote\n⚒️ tutorial: https://www.reconlearn.org/post/real-time-response-1-spanish.html"
+  },
+  {
+    "objectID": "blog/posts/2025-workshop-outbreak-analytics-modelling-mrc-uganda/index.html",
+    "href": "blog/posts/2025-workshop-outbreak-analytics-modelling-mrc-uganda/index.html",
+    "title": "[EN] Analítica de brotes y modelamiento aplicado con R (MRC/UVRI & LSHTM Uganda)",
+    "section": "",
+    "text": "Fui el instructor principal de un taller práctico de fortalecimiento de capacidades de dos semanas sobre analítica de brotes y modelamiento aplicado con R, organizado por la MRC/UVRI & LSHTM Uganda Research Unit en Entebbe, Uganda, del 11 al 22 de agosto de 2025. Los participantes usaron herramientas de Epiverse-TRACE para investigar y responder a brotes de enfermedades. Los materiales están disponibles abajo: los tutoriales.\n\nEnlaces a los materiales:\n\n📘 tutoriales: https://epiverse-trace.github.io/learn\n💬 convocatoria de MRC Uganda: https://x.com/MRC_Uganda/status/1932699086987071498"
+  },
+  {
+    "objectID": "blog/posts/2020-lecture-algorithms-detection-aberrations-epidemiological-surveillance/index.html",
+    "href": "blog/posts/2020-lecture-algorithms-detection-aberrations-epidemiological-surveillance/index.html",
+    "title": "Algoritmos para la detección de aberraciones en la vigilancia epidemiológica",
+    "section": "",
+    "text": "Dicté una clase sobre algoritmos para detectar aberraciones en datos de vigilancia epidemiológica. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://avallecam.github.io/episurv2020/0101-surveillance.html\n🍲 repo: https://github.com/avallecam/episurv2020/blob/main/0101-surveillance.Rmd"
+  },
+  {
+    "objectID": "blog/posts/2021-workshop-introduction-ggplot2/index.html",
+    "href": "blog/posts/2021-workshop-introduction-ggplot2/index.html",
+    "title": "Introducción a ggplot2",
+    "section": "",
+    "text": "Dicté un taller de introducción a la visualización de datos con ggplot2. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/r08ggplot2\n🍿 video: https://youtu.be/waE31-OG8Ho\n🍲 repo: https://github.com/avallecam/workshop_ggplot2"
+  },
+  {
+    "objectID": "blog/posts/2025-interview-reproducibility-data-analysis-uchile/index.html",
+    "href": "blog/posts/2025-interview-reproducibility-data-analysis-uchile/index.html",
+    "title": "Entrevista: prácticas para proyectos de análisis de datos más reproducibles",
+    "section": "",
+    "text": "Después del seminario y el taller en la Escuela de Salud Pública de la Universidad de Chile, respondí cuatro preguntas sobre cómo hacer más reproducibles los proyectos de análisis de datos. Recomendé tres prácticas: el paquete {rcompendium} para estructurar un proyecto, {renv} para registrar las versiones de los paquetes y un README que explique qué hace el análisis y cómo reutilizarlo. También conversamos sobre cómo compartir el código de análisis cuando los datos son restringidos, y sobre qué limita la interoperabilidad de datos entre los sistemas públicos y privados.\nGracias al Grupo de Ciencia de Datos en Salud Pública y a la Escuela de Salud Pública por la invitación. También conocí el enfoque transdisciplinario de la escuela y de la Facultad de Medicina.\n\nEnlaces a los materiales:\n\n📰 entrevista: https://saludpublica.uchile.cl/noticias/227671\n💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_cuatro-reproducibilidad-transdisciplinar-activity-7323522611882127361-CmhM"
+  },
+  {
+    "objectID": "blog/posts/2023-talk-good-practices-reproducible-analysis-epimodelac/index.html",
+    "href": "blog/posts/2023-talk-good-practices-reproducible-analysis-epimodelac/index.html",
+    "title": "Buenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes",
+    "section": "",
+    "text": "Di una charla en el Curso Internacional de Análisis de Brotes y Modelamiento en Salud Pública (EpiModelac 2023) en Bogotá, Colombia, dirigido por la Pontificia Universidad Javeriana como parte de Epiverse-TRACE LAC. En el segundo día del curso, dedicado a estadística y métodos para la respuesta a brotes, presenté buenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes y epidemias. Los materiales están disponibles abajo: un tutorial y la página del curso.\n\nEnlaces a los materiales:\n\n📘 tutorial: https://epiverse-trace.github.io/research-compendium/\n🏫 curso: https://epiverse-trace.github.io/epimodelac/\n💬 publicación de Epiverse-TRACE: https://x.com/Epiverse_TRACE/status/1732870364248654020"
+  },
+  {
+    "objectID": "blog/posts/2021-workshop-introduction-use-projects/index.html",
+    "href": "blog/posts/2021-workshop-introduction-use-projects/index.html",
+    "title": "Introducción al uso de proyectos en R",
+    "section": "",
+    "text": "Dicté un taller sobre la gestión de proyectos con R projects, como parte del curso introductorio de R del CDC Perú. Los materiales están disponibles abajo: diapositivas y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/r02proyectos\n🍲 repo: https://cdcperucursos.github.io/cursorcdc1.html"
+  },
+  {
+    "objectID": "blog/posts/2024-workshop-outbreak-analytics-modelling-gambia/index.html",
+    "href": "blog/posts/2024-workshop-outbreak-analytics-modelling-gambia/index.html",
+    "title": "[EN] Analítica de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)",
+    "section": "",
+    "text": "Fui el instructor principal de la capacitación previa a la cumbre de Epiverse-TRACE “Outbreak Analytics and Applied Modelling with R”, el primer curso de la iniciativa en África. Se realizó en la MRC Unit The Gambia at LSHTM (Fajara) del 25 al 29 de noviembre de 2024, antes de la tercera cumbre anual de Epiverse-TRACE, y fue facilitado por miembros de Epiverse-TRACE del MRCG, la LSHTM y la Pontificia Universidad Javeriana. Durante cinco días, los participantes simularon la transmisión y las intervenciones, limpiaron y visualizaron datos de casos de brotes, accedieron a distribuciones de retrasos, estimaron métricas de transmisión, pronósticos, severidad y superpropagación, y presentaron los desafíos de sus propios datos de brotes. Los materiales están disponibles abajo: el informe de la capacitación (con una foto de todos los participantes), la página del curso y una noticia.\n\nEnlaces a los materiales:\n\n📄 informe de la capacitación: https://doi.org/10.5281/zenodo.14946723\n🏫 página del curso: https://epiverse-trace.github.io/gam-summit/pre-training.html\n📰 noticia de la LSHTM: https://www.lshtm.ac.uk/research/units/mrc-gambia/news/444596/mrcg-lshtm-hosts-3rd-annual-epiverse-summit"
+  },
+  {
+    "objectID": "blog/posts/2017-workshop-reproducible-science-microarray-analysis/index.html",
+    "href": "blog/posts/2017-workshop-reproducible-science-microarray-analysis/index.html",
+    "title": "Ciencia reproducible y análisis de microarreglos",
+    "section": "",
+    "text": "Dicté un taller sobre ciencia reproducible y análisis de microarreglos, como parte de un curso teórico-práctico de Bioinformática. Los materiales están disponibles abajo: diapositivas, un tutorial y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/reproscience-intro\n⚒️ tutorial: https://avallecam.github.io/bioinfo2017/biocmicro.nb.html\n🍲 repo: https://avallecam.github.io/bioinfo2017/"
+  },
+  {
+    "objectID": "blog/posts/2025-talk-epiverse-trace-outbreak-analytics-bma/index.html",
+    "href": "blog/posts/2025-talk-epiverse-trace-outbreak-analytics-bma/index.html",
+    "title": "[EN] Epiverse-TRACE: analítica de brotes y modelamiento aplicado de enfermedades infecciosas",
+    "section": "",
+    "text": "Junto con Abdoelnaser Degoot, y con la moderación de Emmanuel J. Dansu, di en inglés el cuarto webinar trimestral de 2025 de la Black in Mathematics Association (BMA). Presentamos Epiverse-TRACE y la brecha que cubre en el ecosistema de R para la respuesta a brotes. Luego programamos en vivo un modelo SEIR-V para mostrar cómo funcionan juntos los paquetes: {epidemics}, {EpiEstim}, {epiparameter} y {socialmixr}. Los materiales están disponibles abajo: la grabación, con recursos en la descripción del video.\n\nEnlaces a los materiales:\n\n📺 grabación: https://www.youtube.com/watch?v=FSsXIBG_nwI\n💬 publicación de Epiverse-TRACE en LinkedIn: https://www.linkedin.com/posts/epiverse-trace_bma-q4webinar-25-epiverse-trace-for-outbreak-activity-7404155372695064576-NzXA"
+  },
+  {
+    "objectID": "blog/posts/2021-talk-introduction-spatial-analysis/index.html",
+    "href": "blog/posts/2021-talk-introduction-spatial-analysis/index.html",
+    "title": "Introducción al análisis espacial",
+    "section": "",
+    "text": "Di una charla de introducción al análisis espacial. Los materiales están disponibles abajo: diapositivas.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/espacial2021"
+  },
+  {
+    "objectID": "blog/posts/2025-talk-epiverse-trace-cdc-peru-livecoding/index.html",
+    "href": "blog/posts/2025-talk-epiverse-trace-cdc-peru-livecoding/index.html",
+    "title": "Epiverse-TRACE: un ecosistema de software colaborativo para analizar datos y simular escenarios en la respuesta a brotes",
+    "section": "",
+    "text": "Di un webinar por invitación del CDC Perú y el Ministerio de Salud del Perú. La charla tuvo dos partes:\n\nUna introducción a la brecha de software que cubre Epiverse-TRACE, cómo aprenderlo y por qué usamos GitHub.\nUna demostración de programación en vivo sobre limpieza y validación de datos, curvas epidémicas, riesgo de letalidad ajustado por tiempo y variabilidad individual de la transmisión (superpropagación) para el rastreo de contactos. Mostró cómo los paquetes de R nuevos y existentes funcionan junto con el tidyverse: {cleanepi}, {linelist}, {incidence2}, {cfr}, {epiparameter}, {epicontacts}, {fitdistrplus} y {superspreading}.\n\n\nEnlaces a los materiales:\n\n📺 grabación (Facebook): https://www.facebook.com/cdcperuminsa/videos/webinar-epiverse-trace-un-ecosistema-de-software-colaborativo-para-analizar-dato/1249834916760814/\n👥 Epiverse-TRACE: https://epiverse-trace.github.io/people.html\n💬 publicación en LinkedIn: https://www.linkedin.com/posts/avallecam_cdcper%C3%BA-livecoding-interoperabilidad-activity-7332170588435664896-6leK"
+  },
+  {
+    "objectID": "blog/posts/2021-talk-serosurvey-serological-surveys-prevalence-estimation/index.html",
+    "href": "blog/posts/2021-talk-serosurvey-serological-surveys-prevalence-estimation/index.html",
+    "title": "[EN] serosurvey: encuestas serológicas y estimación de la prevalencia bajo clasificación errónea",
+    "section": "",
+    "text": "Di una charla en inglés en useR! 2021 sobre serosurvey, un paquete de R para encuestas serológicas y estimación de la prevalencia bajo clasificación errónea. Los materiales están disponibles abajo: diapositivas, una grabación en video y el repositorio de código.\n\nEnlaces a los materiales:\n\n🍭 diapositivas: https://bit.ly/serosurvey-user21\n🍿 video: https://youtu.be/0mugb1mE68g\n🍲 repo: https://github.com/avallecam/serosurvey-user21"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "[EN] Analítica de brotes y modelamiento aplicado en R: curso corto de la LSHTM\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Epiverse-TRACE: analítica de brotes y modelamiento aplicado de enfermedades infecciosas\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Analítica de brotes y modelamiento aplicado con R (MRC/UVRI & LSHTM Uganda)\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\nEpiverse-TRACE: un ecosistema de software colaborativo para analizar datos y simular escenarios en la respuesta a brotes\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\nEntrevista: prácticas para proyectos de análisis de datos más reproducibles\n\n\n\nEntrevista\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\nBuenas prácticas para un análisis reproducible, abierto y sostenible de datos de epidemias\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Analítica de brotes y modelamiento aplicado con R (capacitación previa a la cumbre de Epiverse-TRACE, Gambia)\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\n\n\n\n\n\n\n\n\nBuenas prácticas para un análisis reproducible, abierto y sostenible en la respuesta a brotes\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2023\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Introducción a la visualización geoespacial\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2022\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de datos en vigilancia epidemiológica II: análisis espacial\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción a R y RStudio\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción al análisis estadístico de epidemias\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nVisualización de datos de salud pública y epidemiología de campo\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción a ggplot2\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción al uso de proyectos en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de datos en vigilancia epidemiológica I: persona, lugar, tiempo y curva epidémica\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducción al análisis espacial\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] serosurvey: encuestas serológicas y estimación de la prevalencia bajo clasificación errónea\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2021\n\n\n\n\n\n\n\n\n\n\n\n\nPruebas de hipótesis con métodos estadísticos no paramétricos\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nAlgoritmos para la detección de aberraciones en la vigilancia epidemiológica\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de #epidemias múltiples y prevalencias con R y purrr\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nPreguntas causales para intervenciones hipotéticas\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2020\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis epidemiológico en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis de microarreglos con Tidyverse y Bioconductor\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\ncdcper: reporte y visualización de datos en CDC Perú usando R\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nEstadística inferencial en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nModelos lineales en R\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\n[EN] Movilidad humana e historia de la malaria en una comunidad periurbana de la Amazonía peruana\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nAnálisis epidemiológico de la epidemia del síndrome de Guillain-Barré en el Perú\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\n[resumen] Cambios en los perfiles de morbilidad y mortalidad en el Perú (2002-2016). Aplicaciones con R y el paquete cdcper\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nR aplicado a la epidemiología\n\n\n\nCharla\n\n\n\n\n\n\n\n\n\n\n\n2019\n\n\n\n\n\n\n\n\n\n\n\n\nRedes reguladoras de genes utilizando teoría de grafos y autómatas finitos\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2017\n\n\n\n\n\n\n\n\n\n\n\n\nCiencia reproducible y análisis de microarreglos\n\n\n\nTaller\n\n\n\n\n\n\n\n\n\n\n\n2017\n\n\n\n\n\n\n\n\n\n\n\n\nTardígrados y bioinformática en la transferencia horizontal de genes\n\n\n\nClase\n\n\n\n\n\n\n\n\n\n\n\n2016\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publicaciones",
+    "section": "",
+    "text": "[Editorial] Ciencia de datos en salud: aplicaciones en el CDC Perú (2019)\n[Opinión] Datos y transparencia para luchar contra el coronavirus (2020)"
+  },
+  {
+    "objectID": "publications.html#escritos",
+    "href": "publications.html#escritos",
+    "title": "Publicaciones",
+    "section": "",
+    "text": "[Editorial] Ciencia de datos en salud: aplicaciones en el CDC Perú (2019)\n[Opinión] Datos y transparencia para luchar contra el coronavirus (2020)"
+  },
+  {
+    "objectID": "publications.html#charlas",
+    "href": "publications.html#charlas",
+    "title": "Publicaciones",
+    "section": "Charlas",
+    "text": "Charlas\nLas diapositivas y grabaciones de mis charlas están reunidas en el blog."
+  },
+  {
+    "objectID": "publications.html#publicaciones-académicas",
+    "href": "publications.html#publicaciones-académicas",
+    "title": "Publicaciones",
+    "section": "Publicaciones académicas",
+    "text": "Publicaciones académicas\nLa lista completa está disponible en  ORCID y  Google Scholar.\n\n\n\n\n\n\n\n\n\n\n\nTítulo\nRevista\nAño\nCitas\n\n\n\n\nUnravelling heterogeneous malaria transmission dynamics in the Peruvian Amazon: insights from a cross-sectional survey\nMalaria Journal\n2024\n8\n\n\nClinical features of Guillain–Barré syndrome and factors associated with mortality during the 2019 outbreak in Peru\nJournal of Neurology\n2022\n10\n\n\nPerfiles hematológicos en pacientes infectados con malaria en un área endémica del Perú\nRevista Peruana de Medicina Experimental y Salud Publica\n2022\n1\n\n\nSARS-CoV-2 prevalence associated to low socioeconomic status and overcrowding in an LMIC megacity: A population-based seroepidemiological survey in Lima, Peru\nEClinicalMedicine\n2021\n90\n\n\nMetodologías cuantitativas: Cálculo del tamaño de muestra con STATA y R\nRevista del Cuerpo Médico del HNAAA\n2020\n155\n\n\nEarly transmission dynamics of COVID-19 in a southern hemisphere setting: Lima-Peru: February 29th–March 30th, 2020.\nInfectious Disease Modelling\n2020\n121\n\n\nMalaria Transmission and Spillover across the Peru–Ecuador Border: A Spatiotemporal Analysis\nInternational Journal of Environmental Research and Public Health\n2020\n36\n\n\nRecomendaciones para describir de forma adecuada una curva epidémica de COVID-19\nRevista Peruana de Medicina Experimental y Salud Pública\n2020\n6\n\n\nIgG subclass responses to excreted-secreted antigens of Plasmodium falciparum in a low-transmission malaria area of the Peruvian Amazon\nMalaria journal\n2018\n14\n\n\n\n\n\n\n← Bio Recursos →"
   }
 ]

@@ -76,3 +76,13 @@ body {
     left: auto;
   }
 }
+
+/* Home page: small note pointing to the other language */
+.lang-note {
+  font-size: 0.875rem;
+  color: var(--bs-secondary-color);
+  margin-bottom: 1rem;
+}
+.lang-note p {
+  margin: 0;
+}
