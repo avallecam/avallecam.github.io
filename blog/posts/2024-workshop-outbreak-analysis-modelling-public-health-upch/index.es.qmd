@@ -1,0 +1,16 @@
+---
+title: "Análisis de Brotes y Modelamiento en Salud Pública (Universidad Peruana Cayetano Heredia)"
+date: "2024-07-08"
+categories: [Taller]
+image: ../../../figure/2024-upch-course-outbreak-analysis-modelling.png
+---
+
+Fui docente del curso virtual "Análisis de Brotes y Modelamiento en Salud Pública" de la Universidad Peruana Cayetano Heredia (UPCH), que empezó el 8 de julio de 2024, junto con Zulma Cucúnuba (Imperial College London) y el CDC Perú. Los participantes aprendieron cómo se expanden las enfermedades infecciosas: estudiaron su transmisión, estimaron sus parámetros y usaron herramientas para calcular métricas precisas y predecir su propagación, trabajando con los tutoriales de Epiverse-TRACE.
+
+![](../../../figure/2024-upch-course-outbreak-analysis-modelling.png){ width=100% }
+
+Enlaces a los materiales:
+
+- 🔒 aula virtual del curso (acceso cerrado, solo para estudiantes inscritos: materiales usados y lecturas complementarias): https://faspa.cayetano.edu.pe/course/info.php?id=15
+- 📄 brochure: https://pesp.cayetano.edu.pe/wp-content/uploads/sites/72/2024/04/Brochure-PESP.pdf
+- 📘 tutoriales: https://epiverse-trace.github.io/learn

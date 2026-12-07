@@ -1,0 +1,16 @@
+---
+title: "[ES] Outbreak analysis and modelling in public health (Universidad Peruana Cayetano Heredia)"
+date: "2024-07-08"
+categories: [Workshop]
+image: ../../../figure/2024-upch-course-outbreak-analysis-modelling.png
+---
+
+I co-taught the virtual course "Análisis de Brotes y Modelamiento en Salud Pública" at the Universidad Peruana Cayetano Heredia (UPCH), starting on 8 July 2024, together with Zulma Cucúnuba (Imperial College London) and CDC Peru. Participants learned how infectious diseases spread: they studied transmission, estimated its parameters and used tools to calculate accurate metrics and forecast spread, working through the Epiverse-TRACE tutorials.
+
+![](../../../figure/2024-upch-course-outbreak-analysis-modelling.png){ width=100% }
+
+Links to materials:
+
+- 🔒 course virtual classroom (closed access, for enrolled students only: materials used and complementary reading): https://faspa.cayetano.edu.pe/course/info.php?id=15
+- 📄 brochure: https://pesp.cayetano.edu.pe/wp-content/uploads/sites/72/2024/04/Brochure-PESP.pdf
+- 📘 tutorials: https://epiverse-trace.github.io/learn
